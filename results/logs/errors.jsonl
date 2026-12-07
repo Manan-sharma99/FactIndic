@@ -1,0 +1,22 @@
+{"ts": "2026-12-04T12:39:54.551040+00:00", "stage": "judge", "document_id": "hi_060120_speaker_cashcamera_orig", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:40:29.637453+00:00", "stage": "judge", "document_id": "hi_060129_nepal_candidate_rj_orig", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:40:43.986293+00:00", "stage": "judge", "document_id": "hi_060129_nepal_candidate_rj_orig", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:40:58.788304+00:00", "stage": "judge", "document_id": "hi_060129_nepal_candidate_rj_orig", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:41:14.501197+00:00", "stage": "judge", "document_id": "hi_060129_nepal_candidate_rj_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:41:31.786779+00:00", "stage": "judge", "document_id": "hi_060129_nepal_candidate_rj_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:41:44.750577+00:00", "stage": "judge", "document_id": "hi_060129_nepal_candidate_rj_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:41:59.991748+00:00", "stage": "judge", "document_id": "mr_international-46175760_orig", "error": "failed after 3 attempts: invalid error category"}
+{"ts": "2026-12-04T12:42:15.453617+00:00", "stage": "judge", "document_id": "mr_international-46175760_orig", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:42:29.361659+00:00", "stage": "judge", "document_id": "mr_international-46175760_orig", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:42:46.112308+00:00", "stage": "judge", "document_id": "mr_international-46175760_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:42:58.548028+00:00", "stage": "judge", "document_id": "mr_international-46175760_cm", "error": "failed after 3 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"}
+{"ts": "2026-12-04T12:43:14.855141+00:00", "stage": "judge", "document_id": "mr_international-46175760_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:43:46.074781+00:00", "stage": "judge", "document_id": "mr_india-45357021_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:43:59.405575+00:00", "stage": "judge", "document_id": "mr_india-45357021_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-04T12:44:14.218557+00:00", "stage": "judge", "document_id": "mr_india-45357021_cm", "error": "failed after 3 attempts: invalid judge evidence"}
+{"ts": "2026-12-07T06:59:53.008734+00:00", "stage": "judge", "document_id": "mr_international-46175760_cm", "error": "failed after 3 attempts: invalid error category"}
+{"ts": "2026-12-07T07:00:23.086097+00:00", "stage": "judge", "document_id": "mr_india-45357021_orig", "error": "failed after 3 attempts: duplicate or ungrounded key entities"}
+{"ts": "2026-12-07T07:59:12.804097+00:00", "stage": "judge", "document_id": "hi_070902_train_loot_orig", "error": "failed after 3 attempts: duplicate or ungrounded key entities"}
+{"ts": "2026-12-07T07:59:32.841034+00:00", "stage": "judge", "document_id": "hi_070902_train_loot_orig", "error": "failed after 3 attempts: duplicate or ungrounded key entities"}
+{"ts": "2026-12-07T07:59:57.626614+00:00", "stage": "judge", "document_id": "hi_070902_train_loot_cm", "error": "failed after 3 attempts: duplicate or ungrounded key entities"}
+{"ts": "2026-12-07T08:05:23.584120+00:00", "stage": "judge", "document_id": "hi_051006_reservation_ap_orig", "error": "failed after 3 attempts: invalid error category"}

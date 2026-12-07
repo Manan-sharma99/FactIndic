@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this project, cite the FactIndic project and the XL-Sum dataset paper."
+title: "FactIndic: Factuality-Aware Summarization for Indic and Code-Mixed Languages"
+authors:
+  - family-names: Sharma
+    given-names: Manan
+version: "1.0.0"
+date-released: "2026-12-07"
+type: software
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/FactIndic"
+abstract: "A prompt-based exploratory study comparing standard, fact-first, and verification-correction summarization workflows for Hindi, Marathi, and synthetic Indic-English code-mixed news text."

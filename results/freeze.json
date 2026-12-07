@@ -1,0 +1,52 @@
+{
+ "dataset_sha256": "a811c97afe7132dde713c89e39e2c8eff9835dd8751de9ae9390b5d751fa44b9",
+ "code_hashes": {
+  "config.py": "6388cb302690ef33be83a020bc851b3d38cd9cc393806e3635f071abfe162ff7",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/dataset.py": "87b1d7fc30a08368402bf0ebb40c10cc9dbbb02c218761b8d005eadb1145f8b6",
+  "src/llm_client.py": "a1dae7dac14f39291e6ecbd2b73dbebad73898009da001f8f510fceeaa243564",
+  "src/pipeline.py": "0faa4a2d38683d3d779802d3f9bbbde659b4e36be9e5b52f6c29c3d40d5acfae",
+  "src/preprocessing.py": "411cf9fe3d048dff1fd34397bba32f7f59d4f9be2cd68135724390b294d07e48",
+  "src/summarizer.py": "a6d3a09640981c08eafea1835ce7f7e44ee5e30b8fbc7413562f9bef9e758635",
+  "src/verifier.py": "4e573440ee02c5a8a653d2452c3ced82a0b3a4832ee9e483140b744589ea4b09",
+  "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evaluation/analysis.py": "84ccbf782813c21789856ff82d87fc7d641c7d5ce49012c04accc7d7985f3d30",
+  "evaluation/annotation.py": "3b9ed6e3ccd719bf4d339559aa7c86088ac5ff26e585fbf44c314a5e3386ea81",
+  "evaluation/judge.py": "0b29876b60044bff5745c72616ef503a4566703cfa190c3f7194d921f7d24564",
+  "evaluation/metrics.py": "5331452fb82dc8444e2c02b69ba63ad04d03ea95cba279cf2e24e6e1aa33afc4",
+  "evaluation/run_experiments.py": "2df4e74dd53134a3e59c8705808495e7edc8caf378c8e3fbb16811bd4406d860",
+  "evaluation/stress.py": "e3d1291b1d99c7c434ae5db0058486108b6ca3cfde41a1a666a42f0c3d2d9056"
+ },
+ "prompt_hashes": {
+  "codemix.txt": "d39cf888566d8bd122e5abf8f5a6dbd834f3b1058d51e5d4740d87e9fae4fde9",
+  "evaluation.txt": "050a1499e94695e33dd7cc04be830a59a3d5e6e774353056742d5f81b689a2f0",
+  "fact_first.txt": "b151b725dd8c2fd0c1da1c4603fdf457d54ad98d14aca275c3e1df0fcae1a599",
+  "keyfacts.txt": "6ff56adf4da750a99c256150677b8ada9a9fd2eb18c9313f762861400ec0ede1",
+  "romanize.txt": "022087739be24a2257e128f985a6244b17a21c86681029dcd9558bd3a83ab04a",
+  "standard.txt": "5c50ee0fd5bd0edc0672ca54327a51f4942057eadd19c49652a2e1ac18018fea",
+  "verify_correct.txt": "2f18d341c0bee36902def9fb4c84f5660343225d24fa1e55d371d959d7356a1a"
+ },
+ "prompt_version": "v2",
+ "gen_model": "gemini-3.5-flash-lite",
+ "eval_model": "gemini-2.5-flash",
+ "target_words": [
+  30,
+  60
+ ],
+ "temperature": 0.0,
+ "seed": 42,
+ "thinking_budget": null,
+ "languages": [
+  "hi",
+  "mr"
+ ],
+ "cmi_target": [
+  10.0,
+  40.0
+ ],
+ "article_words": [
+  150,
+  450
+ ],
+ "frozen_at": "2026-12-07T07:38:30.253332+00:00"
+}

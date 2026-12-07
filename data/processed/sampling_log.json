@@ -1,0 +1,82 @@
+{
+ "seed": 42,
+ "article_words": [
+  150,
+  450
+ ],
+ "split_pool": "test",
+ "repo": "csebuetnlp/xlsum",
+ "revision": "651dcf16e996d411b12f0bb7b8fc671788f24193",
+ "license": "CC BY-NC-SA 4.0",
+ "timestamp": "2026-12-04T12:07:39.457617+00:00",
+ "languages": {
+  "hi": {
+   "file": "hindi/xlsum-test.parquet",
+   "pool": 8847,
+   "after_filter": 5098,
+   "dev_ids": [
+    "060120_speaker_cashcamera",
+    "060129_nepal_candidate_rj",
+    "070916_plane_crash",
+    "international-40429727",
+    "051201_aids_day"
+   ],
+   "test_ids": [
+    "151025_shatrughan_sinha_attacks_bjp_aa",
+    "070101_indonesia_plane",
+    "071217_gujjar_meena",
+    "070902_train_loot",
+    "050813_iraq_xonstitution",
+    "160403_syrian_alawites_pu",
+    "060414_nepal_opposition",
+    "050205_brazil_samba",
+    "050404_kashmir_dryrun",
+    "061207_sbi_israel",
+    "120816_pak_shia_ak",
+    "160331_t20_cricket_india_westindies_social_aj",
+    "040328_missindia",
+    "050913_gaza_withdrawal",
+    "051006_reservation_ap",
+    "151229_saudi_arabia_budget_oil_rp",
+    "080829_abhinav_angry",
+    "150422_srilanka_president_s_borther_arrested_md",
+    "050527_shia_sunni_events",
+    "041010_phoolwalon_ki_sair"
+   ]
+  },
+  "mr": {
+   "file": "marathi/xlsum-test.parquet",
+   "pool": 1362,
+   "after_filter": 467,
+   "dev_ids": [
+    "international-46175760",
+    "india-45357021",
+    "india-47432150",
+    "international-41937825",
+    "india-53510434"
+   ],
+   "test_ids": [
+    "international-53802904",
+    "india-57342770",
+    "india-42388648",
+    "india-55392202",
+    "india-48053343",
+    "india-54476424",
+    "india-56634505",
+    "india-53500547",
+    "international-42899147",
+    "international-48826801",
+    "international-54955982",
+    "india-54097467",
+    "india-52382564",
+    "india-42047923",
+    "international-46010334",
+    "india-42549757",
+    "india-44545440",
+    "india-54054124",
+    "india-57039517",
+    "india-48082096"
+   ]
+  }
+ }
+}

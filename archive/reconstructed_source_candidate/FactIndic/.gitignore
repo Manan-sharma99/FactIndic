@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+results/
+data/processed/
+data/annotations/*.csv
+data/annotations/*.json
+*.zip

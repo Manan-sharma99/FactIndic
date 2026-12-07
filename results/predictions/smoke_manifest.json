@@ -1,0 +1,37 @@
+{
+  "split": "dev",
+  "dataset_inputs": 12,
+  "selected_ids": [
+    "hi_060120_speaker_cashcamera_orig",
+    "hi_060120_speaker_cashcamera_cm"
+  ],
+  "run": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "temperature": 0.0,
+    "target_words": [
+      30,
+      60
+    ],
+    "seed": 42,
+    "thinking_budget": null,
+    "mock": false,
+    "code_hashes": {
+      "config.py": "6388cb302690ef33be83a020bc851b3d38cd9cc393806e3635f071abfe162ff7",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/dataset.py": "87b1d7fc30a08368402bf0ebb40c10cc9dbbb02c218761b8d005eadb1145f8b6",
+      "src/llm_client.py": "a1dae7dac14f39291e6ecbd2b73dbebad73898009da001f8f510fceeaa243564",
+      "src/pipeline.py": "0faa4a2d38683d3d779802d3f9bbbde659b4e36be9e5b52f6c29c3d40d5acfae",
+      "src/preprocessing.py": "411cf9fe3d048dff1fd34397bba32f7f59d4f9be2cd68135724390b294d07e48",
+      "src/summarizer.py": "a6d3a09640981c08eafea1835ce7f7e44ee5e30b8fbc7413562f9bef9e758635",
+      "src/verifier.py": "4e573440ee02c5a8a653d2452c3ced82a0b3a4832ee9e483140b744589ea4b09",
+      "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evaluation/analysis.py": "1d7b9845c70c64a7924d55860c8c529922214c539ead714aac27f9d91cca875c",
+      "evaluation/annotation.py": "3b9ed6e3ccd719bf4d339559aa7c86088ac5ff26e585fbf44c314a5e3386ea81",
+      "evaluation/judge.py": "b2ddd00aad49a00b55ff6fbaf19a3c4e26fd53abac34619ce9d4a3e3df99dc1d",
+      "evaluation/metrics.py": "5331452fb82dc8444e2c02b69ba63ad04d03ea95cba279cf2e24e6e1aa33afc4",
+      "evaluation/run_experiments.py": "b2ccdaefd7638b2f15313babafa455d78cca98cace9ad7a906cec05b3fc7aaa6",
+      "evaluation/stress.py": "e3d1291b1d99c7c434ae5db0058486108b6ca3cfde41a1a666a42f0c3d2d9056"
+    }
+  }
+}

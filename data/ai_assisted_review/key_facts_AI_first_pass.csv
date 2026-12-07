@@ -1,0 +1,999 @@
+﻿pair_id,language,split,fact_id,suggested_text,evidence_ids,evidence_ok,status,decision(approve/reject/edit/add),edited_text,reviewer_id,review_complete(yes),source_numbered,ai_review_status,ai_recommendation,ai_evidence_ids_suggested,ai_review_reason,ai_confidence,ai_suggested_addition,ai_addition_evidence_ids
+hi_151025_shatrughan_sinha_attacks_bjp_aa,hi,test,F1,"शत्रुघ्न सिन्हा ने ट्वीट कर कहा कि उनके पार्टी कार्यकर्ता, मित्र, समर्थक और शुभचिंतक हैरान हैं कि वह चुनाव प्रचार में क्यों नहीं दिख रहे हैं।",S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] रविवार को उन्होंने ट्वीट कर कहा, ""मेरी पार्टी के कार्यकर्ता, मित्र, समर्थक और शुभचिंतक हैरान हैं कि मैं क्यों चुनाव प्रचार में नहीं दिख रहा हूं.
+[S2] मैंने उन्हें भरोसा दिलाता हूं कि ये मेरी मर्ज़ी से नहीं हो रहा है."" अपने बयानों से अक्सर पार्टी नेतृत्व के लिए मुश्किलें खड़ी करने वाले शत्रुघ्न सिन्हा ने ये भी कहा कि उन्हें कुछ असुरक्षित स्थानीय नेता चुनाव प्रचार से दूर रख रहे हैं और वो इन नेताओं को भली भांति जानते हैं.
+[S3] 'शॉट्गन' ने फिर ट्वीट के ज़रिए साधा निशाना.
+[S4] उन्होंने ट्वीट किया, ""मुहब्बत करने वाले, कम न होंगे लेकिन तेरी महफ़िल में हम नहीं होंगे."" इससे पहले भी सिन्हा दाल की बढ़ती क़ीमतों को लेकर अपनी पार्टी पर निशाना साध चुके हैं.
+[S5] समाप्त यही नहीं, मुख्यमंत्री नीतीश कुमार और आरजेडी मुखिया लालू प्रसाद यादव से उनकी नज़दीकियां भी पार्टी नेतृत्व के लिए सिरदर्द रही हैं.
+[S6] पहले भी बिहार विधानसभा चुनावों में भाजपा के ख़राब प्रदर्शन की आशंका जता चुके शत्रुघ्न ने ट्वीट किया, ""फिर भी, बिहार और उसके लोगों के व्यापक हित में मैं उम्मीद और प्रार्थना करता हूं कि हमारे लोगों को मतदाताओं की समर्थन और भरोसा मिले."" (बीबीसी हिंदी के एंड्रॉएड ऐप के लिए आप यहां क्लिक कर सकते हैं.
+[S7] आप हमें फ़ेसबुक और ट्विटर पर फ़ॉलो भी कर सकते हैं.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151025_shatrughan_sinha_attacks_bjp_aa,hi,test,F2,शत्रुघ्न सिन्हा ने भरोसा दिलाया कि उनका चुनाव प्रचार में न दिखना उनकी मर्जी से नहीं हो रहा है।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151025_shatrughan_sinha_attacks_bjp_aa,hi,test,F3,"शत्रुघ्न सिन्हा के अनुसार, कुछ असुरक्षित स्थानीय नेता उन्हें चुनाव प्रचार से दूर रख रहे हैं और वह इन नेताओं को भली-भांति जानते हैं।",S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151025_shatrughan_sinha_attacks_bjp_aa,hi,test,F4,शत्रुघ्न सिन्हा ने ट्वीट किया कि मुहब्बत करने वाले कम न होंगे लेकिन तेरी महफ़िल में हम नहीं होंगे।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151025_shatrughan_sinha_attacks_bjp_aa,hi,test,F5,मुख्यमंत्री नीतीश कुमार और आरजेडी मुखिया लालू प्रसाद यादव से शत्रुघ्न सिन्हा की नज़दीकियां पार्टी नेतृत्व के लिए सिरदर्द रही हैं।,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151025_shatrughan_sinha_attacks_bjp_aa,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_151025_shatrughan_sinha_attacks_bjp_aa,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_070101_indonesia_plane,hi,test,F1,एडम एयर का बोइंग 737 विमान जावा के सुराबाया से उत्तरी सुलावेसी जा रहा था।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] विमान कंपनी एडम एयर का बोइंग 737 विमान जावा के सुराबाया से उत्तरी सुलावेसी जा रहा था.
+[S2] उड़ान के दौरान ही विमान के चालक दल का संपर्क नियंत्रण कक्ष से टूट गया.
+[S3] इस विमान पर 96 यात्री और चालक दल के छह सदस्य सवार थे.
+[S4] अधिकारियों का कहना है कि 12 लोग जीवित बच गए हैं लेकिन उनकी स्थिति के बारे में अभी तक जानकारी नहीं मिली है.
+[S5] स्थानीय पुलिस प्रमुख कर्नल गेनॉट हरियांतो ने कहा, ""विमान पूरी तरह नष्ट हो गया है और कई शव मलबे के आस-पास बिखरे हुए हैं."" जहाँ विमान दुर्घटनाग्रस्त हुआ वो जगह पश्चिमी सुलावेसी के पोलेवाली शहर से 20 किलोमीटर दूर है.
+[S6] शुरू में ख़राब मौसम के कारण राहत कार्यों में विलंब हुआ था लेकिन अब मौसम साफ हो गया है.
+[S7] पोलेवाली मंडार क्षेत्र के प्रमुख अली बाल मस्दार ने बताया, ""90 लोगों के मारे जाने की पुष्टि हो गई है लेकिन बाकी बचे लोगों के बारे में हमें पता नहीं है.
+[S8] दुर्घटना 700 मीटर ऊँची पहाड़ियों पर हुई."" ख़राब मौसम बचाव कार्य के प्रभारी नौसेना अधिकारी ने बीबीसी को बताया कि जब आपात संकेत भेजे गए तब विमान सुलावेसी के जंगलों के ऊपर उड़ान भर रहा था.
+[S9] उस समय ये विमान 35 हज़ार फ़ीट की ऊँचाई पर उड़ रहा था.
+[S10] पिछले कुछ दिनों के दौरान इस इलाक़े का मौसम काफ़ी ख़राब है.
+[S11] यहाँ तेज़ हवाएँ चल रही हैं और तूफ़ान जैसी स्थिति है.
+[S12] वायुसेना के विमान और सरकारी हेलीकॉप्टर को बचाव कार्य के लिए तैयार कर दिया गया है लेकिन ख़राब मौसम की वजह से बचाव कार्य रात को स्थगित कर दिया गया था.
+[S13] ख़राब मौसम के कारण ही जावा तट से कुछ दूर समुद्र में शनिवार को एक यात्री जहाज डूब गया.
+[S14] इस पर 400 लोग सवार थे और इनके बारे में भी कोई जानकारी नहीं मिल सकी है.
+[S15] एडम एयर निजी विमानसेवा कंपनी है.
+[S16] इसने वर्ष 2003 में विमान सेवा में क़दम रखा था.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_070101_indonesia_plane,hi,test,F2,दुर्घटनाग्रस्त विमान पर 96 यात्री और चालक दल के छह सदस्य सवार थे।,S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S3,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_070101_indonesia_plane,hi,test,F3,अधिकारियों के अनुसार 12 लोग जीवित बच गए हैं लेकिन उनकी स्थिति अज्ञात है।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_070101_indonesia_plane,hi,test,F4,पोलेवाली मंडार क्षेत्र के प्रमुख अली बाल मस्दार ने 90 लोगों के मारे जाने की पुष्टि की है।,S7,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S7,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_070101_indonesia_plane,hi,test,F5,यह विमान दुर्घटना 700 मीटर ऊँची पहाड़ियों पर हुई।,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_070101_indonesia_plane,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_070101_indonesia_plane,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_071217_gujjar_meena,hi,test,F1,"गोलमा देवी, जो कि मीणा समुदाय की नेता और राज्य सरकार में खाद्य एवं आपूर्ति मंत्री किरोड़ी लाल मीणा की पत्नी हैं, ने कल देर रात मुख्यमंत्री वसुंधरा राजे को इस्तीफ़ा सौंपा।",S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] मीणा समुदाय के नेता और राज्य सरकार में खाद्य एवं आपूर्ति मंत्री किरोड़ी लाल मीणा की पत्नी गोलमा देवी ने कल देर रात मुख्यमंत्री वसुंधरा राजे को इस्तीफ़ा सौंपा.
+[S2] आयोग की रिपोर्ट को कल कैबिनेट के सामने रखा जाएगा.
+[S3] रिपोर्ट सौंपने के बाद जस्टिस चोपड़ा ने संवाददाताओं से बातचीत में कहा कि उनसे एक सलाह मांगी गई थी और उन्होंने अपनी सिफारिशें दे दी हैं.
+[S4] उनका कहना था कि समस्याओं को सौहार्द्रपूर्ण तरीके से सुलझाया जाना चाहिए.
+[S5] गूजरों की आरक्षण संबंधी मांग और उसके कारण हुई हिंसा के बाद राज्य सरकार ने जस्टिस चोपड़ा की अध्यक्षता में एक आयोग का गठन किया था.
+[S6] ख़बरें हैं कि आयोग ने गूजरों की आरक्षण की मांग को लेकर ऐसी सिफ़ारिशें की हैं जो मीणा समुदाय को पसंद नहीं हैं.
+[S7] संभवत इसी कारण मीणा समुदाय के नेता किरोड़ी लाल मीणा ने इस्तीफ़ा दिया है.
+[S8] उल्लेखनीय है कि राजस्थान में गूजर समुदाय अनुसूचित जनजाति का दर्ज़ा दिए जाने की मांग कर रहा है जिसका मीणा समुदाय यह कहते हुए विरोध कर रहे हैं कि इससे उनको मिलने वाली सुविधाएं कम हो जाएंगी.
+[S9] इस बीच दोनों समुदायों ने एक दूसरे को हद में रहकर बात करने की सलाह दी है औऱ चेतावनी दी है.
+[S10] इसे देखते हुए राज्य के 14 ज़िलों में सुरक्षा बढ़ा दी गई है क्योंकि मई महीने में इसी तरह की गर्मागर्मी के बाद दोनों समुदायों के बीच हिंसा हुई थी और 20 से अधिक लोग मारे भी गए थे.
+[S11] राज्य के गृह मंत्री गुलाब चंद कटारिया का कहना है कि सुरक्षा व्यवस्था पर्याप्त है और किसी भी तरह की अप्रिय स्थिति से निपटने के उपाय किए गए हैं.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_071217_gujjar_meena,hi,test,F2,गूजरों की आरक्षण संबंधी मांग और उसके कारण हुई हिंसा के बाद राज्य सरकार ने जस्टिस चोपड़ा की अध्यक्षता में एक आयोग का गठन किया था।,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_071217_gujjar_meena,hi,test,F3,आयोग ने गूजरों की आरक्षण की मांग को लेकर ऐसी सिफ़ारिशें की हैं जो मीणा समुदाय को पसंद नहीं हैं और संभवत इसी कारण किरोड़ी लाल मीणा ने इस्तीफ़ा दिया है।,"S6,S7",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S6,S7",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_071217_gujjar_meena,hi,test,F4,"राजस्थान में गूजर समुदाय अनुसूचित जनजाति का दर्ज़ा दिए जाने की मांग कर रहा है, जिसका मीणा समुदाय यह कहते हुए विरोध कर रहा है कि इससे उनको मिलने वाली सुविधाएं कम हो जाएंगी।",S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_071217_gujjar_meena,hi,test,F5,"मई महीने में इसी तरह की गर्मागर्मी के बाद दोनों समुदायों के बीच हिंसा हुई थी और 20 से अधिक लोग मारे गए थे, जिसे देखते हुए राज्य के 14 ज़िलों में सुरक्षा बढ़ा दी गई है।",S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_071217_gujjar_meena,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_071217_gujjar_meena,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_070902_train_loot,hi,test,F1,उत्तर प्रदेश पुलिस ने ब्रजेश कुमार वर्मा को एसी प्रथम श्रेणी के यात्री और कानपुर के डॉक्टर अनुराग मित्तल की हत्या कर लूटपाट करने के आरोप में गिरफ्तार किया है।,"S1,S3,S4",False,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] उत्तर प्रदेश पुलिस ने एक ऐसे पढ़े लिखे शातिर युवक को गिरफ़्तार किया है, जिसने जल्दी पैसा कमाने के लिए सुनियोजित रूप से एसी प्रथम श्रेणी का टिकट लिया और बगल वाले यात्री की हत्या कर कई लाख रूपए लूट लिए.
+[S2] हत्या के बाद उसने लाश चलती ट्रेन से फेंक दी.
+[S3] गिरफ़्तार युवक ब्रजेश कुमार वर्मा के शिकार बने कानपुर के चर्चित डॉक्टर अनुराग मित्तल.
+[S4] पुलिस ने ब्रजेश को लूट के माल के साथ गिरफ़्तार कर लिया.
+[S5] अनुराग मित्तल 27 अगस्त को श्रमशक्ति एक्सप्रेस से कानपुर से दिल्ली आ रहे थे, मगर उनका शव हाथरस स्टेशन के पास बरामद हुआ.
+[S6] इस हत्याकांड के बाद आम लोगों का गुस्सा फूटा तो प्रशासन सक्रिय हुई.
+[S7] स्पेशल टास्क फ़ोर्स (एसटीएफ), रेलवे सुरक्षा बल (जीआरपी) और सिविल पुलिस ने काफी मशक्कत के बाद इस हत्याकांड की पड़तें खोल दीं.
+[S8] दरअसल डॉक्टर मित्तल से लूटे गए आठ हज़ार अमरीकी डॉलर ब्रजेश की गिरफ़्तारी का कारण बन गया.
+[S9] वह इन्हें भारतीय रुपयों में भुनाने में लगे थे लेकिन पुलिस को भनक लग गई.
+[S10] शौक ब्रजेश ने पुलिस हिरासत में ही पत्रकारों को बताया कि उन्होंने डॉक्टर से लूटे गए पैसों से एक बाइक और एक लैपटॉप ख़रीदी है.
+[S11] वह फ़र्जी पते और नाम से टिकटें बनवाता था.
+[S12] उनका कहना है कि वह बीएससी का छात्र है.
+[S13] देहरादून में भी पढ़ाई के दौरान वह ब्रजेश एक बैंक में एजेंट की नौकरी करता था जहाँ उसे ये पता चला कि अमूमन एसी फर्स्ट क्लास में लोग काफी पैसा लेकर यात्रा करते हैं.
+[S14] राजकीय रेलवे पुलिस के इंस्पेक्टर जनरल गुरुदर्शन सिंह इसे एक चौंकाने वाली घटना मानते हैं.
+[S15] वो कहते हैं, “रेलवे को एसी बोगी में आरक्षण करा कर चलने वालों की पहचान सुनिश्चित करने की सलाह दी जाएगी”",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,"S1,S3,S4","The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_070902_train_loot,hi,test,F2,डॉक्टर अनुराग मित्तल 27 अगस्त को श्रमशक्ति एक्सप्रेस से कानपुर से दिल्ली आ रहे थे और उनका शव हाथरस स्टेशन के पास बरामद हुआ।,S5,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,S5,"The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_070902_train_loot,hi,test,F3,ब्रजेश कुमार वर्मा ने डॉक्टर मित्तल से लूटे गए आठ हज़ार अमरीकी डॉलर को भारतीय रुपयों में भुनाने की कोशिश की जिससे पुलिस को उसकी भनक लग गई और उसकी गिरफ्तारी हुई।,"S8,S9",False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,"S8,S9","The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_070902_train_loot,hi,test,F4,ब्रजेश ने पुलिस हिरासत में बताया कि उसने डॉक्टर से लूटे गए पैसों से एक बाइक और एक लैपटॉप खरीदी है।,S10,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,S10,"The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_070902_train_loot,hi,test,F5,"ब्रजेश बीएससी का छात्र है और देहरादून में पढ़ाई के दौरान एक बैंक में एजेंट की नौकरी करता था, जहाँ उसे पता चला कि एसी फर्स्ट क्लास में लोग काफी पैसा लेकर यात्रा करते हैं।","S12,S13",False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,"S12,S13","The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_070902_train_loot,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_070902_train_loot,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050813_iraq_xonstitution,hi,test,F1,इराक़ी नेताओं ने कई मुद्दों पर अपने मतभेद सुलझा लिए हैं लेकिन संघीय शासन व्यवस्था और क़ानून बनाने में इस्लाम की भूमिका पर बातचीत जारी रहेगी.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] राष्ट्रपति तलाबानी ने कहा कि इराक़ी नेताओं ने कई मुद्दों पर अपने मतभेद सुलझा लिए हैं लेकिन संघीय शासन व्यवस्था और क़ानून बनाने में इस्लाम की भूमिका पर बातचीत जारी रहेगी.
+[S2] बग़दाद स्थित एक बीबीसी संवाददाता का कहना है कि केंद्र सरकार और प्रांतों के बीच तेल से मिलने वाले राजस्व के बँटवारे पर अंतरिम समझौता हो गया है.
+[S3] बीबीसी संवाददाता का कहना है कि कुछ मुद्दों को दरकिनार किए बिना कैसे पूर्ण रूप से सहमति बन पाती है- यह बड़ा मुश्किल होगा.
+[S4] महत्वपूर्ण दिन अभी भी संविधान पर सहमति के लिए बातचीत जारी है और कई मुद्दों पर प्रगति हुई है.
+[S5] जानकारों का कहना है कि इराक़ी संविधान को लेकर रविवार का दिन काफ़ी महत्वपूर्ण साबित हो सकता है.
+[S6] नए संविधान का मसौदा तैयार करने में जुटे कई गुटों की इस मुद्दे पर अलग-अलग राय है कि इराक़ कैसा देश होगा और इसमें धर्म की क्या भूमिका होगी.
+[S7] शिया मुसलमान चाहते हैं कि देश में इस्लामी क़ानून लागू हो लेकिन वे इराक़ को इस्लामी गणराज्य बनाने की अपनी महत्वपूर्ण मांग छोड़ने को राज़ी हो गए हैं.
+[S8] बदले में कुर्द भी इस बात पर राज़ी हो गए हैं कि वे इराक़ को एक संघीय गणराज्य बनाने पर ज़ोर नहीं देंगे.
+[S9] लेकिन संघीय शासन व्यवस्था अभी भी बातचीत में विवाद का केंद्र बनी हुई है.
+[S10] इराक़ के सुन्नी मुसलमान इसका विरोध कर रहे हैं.
+[S11] उनका तर्क है कि अगर ऐसा हुआ तो देश का विभाजन हो सकता है.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050813_iraq_xonstitution,hi,test,F2,केंद्र सरकार और प्रांतों के बीच तेल से मिलने वाले राजस्व के बँटवारे पर अंतरिम समझौता हो गया है.,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050813_iraq_xonstitution,hi,test,F3,शिया मुसलमान चाहते हैं कि देश में इस्लामी क़ानून लागू हो लेकिन वे इराक़ को इस्लामी गणराज्य बनाने की अपनी महत्वपूर्ण मांग छोड़ने को राज़ी हो गए हैं.,S7,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S7,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050813_iraq_xonstitution,hi,test,F4,कुर्द इस बात पर राज़ी हो गए हैं कि वे इराक़ को एक संघीय गणराज्य बनाने पर ज़ोर नहीं देंगे.,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050813_iraq_xonstitution,hi,test,F5,संघीय शासन व्यवस्था अभी भी बातचीत में विवाद का केंद्र बनी हुई है और इराक़ के सुन्नी मुसलमान इसका विरोध कर रहे हैं.,"S9,S10",False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,"S9,S10","The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_050813_iraq_xonstitution,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050813_iraq_xonstitution,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_160403_syrian_alawites_pu,hi,test,F1,"बीबीसी को मिले दस्तावेज़ के अनुसार, अलावी संप्रदाय के सामुदायिक और धार्मिक नेताओं ने अपने संप्रदाय की भविष्य की रूपरेखा तैयार की है।",S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] बीबीसी को मिले इस दस्तावेज़ में अलावी संप्रदाय के सामुदायिक और धार्मिक नेताओं ने अपने संप्रदाय की भविष्य की रूपरेखा तैयार की है.
+[S2] इस दस्तावेज़ को तैयार करने में अहम भूमिका निभाने वालों का कहना है कि अलावी संप्रदाय असद के शासन से पहले भी अस्तित्व में था और उसके बाद भी रहेगा.
+[S3] उनका कहना है कि यह दस्तावेज़ अलावी संप्रदाय की मुक्ति का मार्ग प्रशस्त करेगा और उनकी अलग पहचान अलावियों और असद शासन के बीच की गर्भनाल को अलग करने का काम करेगा.
+[S4] आठ पन्नों के दस्तावेज़ में अलावियों के लिए इस्लाम के भीतर तीसरे मॉडल की बात कही गई है.
+[S5] समाप्त अलावी नेताओं का कहना है कि यह संप्रदाय शिया इस्लाम का हिस्सा नहीं है जैसा कि शिया धार्मिक नेता अब तक बताते रहे हैं.
+[S6] उनका कहना है कि वे इस्लाम में विभिन्न संप्रदायों के बीच मतभेद को दूर करने के लिए प्रतिबद्ध हैं.
+[S7] धर्मनिरपेक्षता को सीरिया का भविष्य बताते हुए इन नेताओं ने कहा कि देश में ऐसी शासन व्यवस्था होनी चाहिए जिसमें इस्लाम, ईसाई और दूसरे धर्मों को बराबरी का स्थान दिया जाएगा.
+[S8] अलावी संप्रदाय का उदय 10वीं शताब्दी में पड़ोसी देश इराक़ में हुआ था और सीरिया में इनकी आबादी क़रीब 12 प्रतिशत है.
+[S9] अलावियों के धार्मिक विश्वासों के बारे में बहुत कम जानकारी है क्योंकि वे अपनी पहचान छिपाकर रखते हैं.
+[S10] हालांकि अधिकांश स्रोतों के मुताबिक़ अलावी ख़ुद को पहले शिया इमाम अली से जोड़कर देखते हैं.
+[S11] उनकी धार्मिक आस्थाएं शिया इस्लाम के मुख्य फिरके इथना आशरी से कुछ अलग हैं.
+[S12] (बीबीसी हिन्दी के एंड्रॉएड ऐप के लिए आप यहां क्लिक कर सकते हैं.
+[S13] आप हमें फ़ेसबुक और ट्विटर पर फ़ॉलो भी कर सकते हैं.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160403_syrian_alawites_pu,hi,test,F2,आठ पन्नों के इस दस्तावेज़ में अलावियों के लिए इस्लाम के भीतर तीसरे मॉडल की बात कही गई है।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160403_syrian_alawites_pu,hi,test,F3,अलावी नेताओं का कहना है कि यह संप्रदाय शिया इस्लाम का हिस्सा नहीं है।,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160403_syrian_alawites_pu,hi,test,F4,अलावी संप्रदाय का उदय 10वीं शताब्दी में पड़ोसी देश इराक़ में हुआ था।,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160403_syrian_alawites_pu,hi,test,F5,सीरिया में अलावी संप्रदाय की आबादी क़रीब 12 प्रतिशत है।,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160403_syrian_alawites_pu,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,The current suggestions do not capture the article’s central secular-governance proposal.,medium,"इन नेताओं ने धर्मनिरपेक्षता को सीरिया का भविष्य बताते हुए ऐसी शासन व्यवस्था की वकालत की जिसमें इस्लाम, ईसाई और दूसरे धर्मों को बराबरी का स्थान मिले।",S7
+hi_160403_syrian_alawites_pu,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_060414_nepal_opposition,hi,test,F1,राजा ज्ञानेंद्र ने गुरुवार को नेपाली टीवी पर संदेश देकर राजनीतिक दलों से बातचीत के लिए आगे आने की अपील की ताकि देश में 'पूर्ण लोकतांत्रिक चुनाव' हो सकें।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] गुरुवार को नेपाली टीवी पर दिए संदेश में राजा ज्ञानेंद्र ने राजनीतिक दलों से अपील की थी कि वे बातचीत के लिए आगे आएँ ताकि देश में 'पूर्ण लोकतांत्रिक चुनाव' हो सकें.
+[S2] लेकिन नेपाली कांग्रेस पार्टी के नेता कृष्णा सितुअल ने कहा कि राजा अपने प्रत्यक्ष शासन को और बढ़ाना चाहते हैं.
+[S3] उन्होंने कहा कि राजा ने प्रदर्शनकारियों की मांगों की ओर कोई ध्यान नहीं दिया है.
+[S4] उन्होंने कहा कि विपक्षी दल अपने प्रदर्शन को और तेज़ करेंगे जब तक कि उन्हें राजा से छुटकारा न मिल जाए.
+[S5] उम्मीद इस बीच गृह मंत्री कमाल थापा ने बीबीसी से बातचीत में ये उम्मीद जताई कि एक साल के अंदर सुरक्षा व्यवस्था की स्थिति में सुधार होगा और प्रामाणिक चुनाव हो पाएँगे.
+[S6] थापा ने कहा कि सरकार नेपाल की स्थिति को लेकर अंतरराष्ट्रीय स्तर पर व्यक्त की जा रही चिंताओं का समझती है.
+[S7] उन्होंने कहा कि इसका एक ही रास्ता है और वो है- चुनाव कराना.
+[S8] नेपाल नरेश ज्ञानेंद्र ने 14 महीने पहले लोकतांत्रिक सरकार को बर्ख़ास्त करके सत्ता अपने हाथ में ले ली थी.
+[S9] तभी से नेपाल में प्रदर्शनों का दौर जारी है.
+[S10] गुरुवार को नेपाली नव वर्ष के मौक़े पर नेपाल नरेश ने राजनीतिक दलों को बातचीत का न्यौता दिया और अपना पक्ष दोहराया कि वे जल्द ही देश में आम चुनाव कराना चाहते हैं.
+[S11] काठमांडू से बीबीसी संवाददाता चार्ल्स हैविलैंड का कहना है कि नेपाल नरेश पहले भी चुनावों को लेकर ऐसे बयान दे चुके हैं.
+[S12] एक विपक्षी नेता ने बीबीसी को बताया कि देश में उस समय तक आम चुनाव का कोई मतलब नहीं जब तक कि माओवादियों को अहिंसक राजनीति में न लाया जाए.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_060414_nepal_opposition,hi,test,F2,नेपाली कांग्रेस पार्टी के नेता कृष्णा सितुअल ने कहा कि राजा अपने प्रत्यक्ष शासन को और बढ़ाना चाहते हैं और उन्होंने प्रदर्शनकारियों की मांगों पर कोई ध्यान नहीं दिया है।,"S2,S3",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S2,S3",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_060414_nepal_opposition,hi,test,F3,विपक्षी दल अपने प्रदर्शन को तब तक और तेज़ करेंगे जब तक कि उन्हें राजा से छुटकारा न मिल जाए।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_060414_nepal_opposition,hi,test,F4,गृह मंत्री कमाल थापा ने बीबीसी से बातचीत में उम्मीद जताई कि एक साल के भीतर सुरक्षा व्यवस्था की स्थिति में सुधार होगा और प्रामाणिक चुनाव हो पाएँगे।,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_060414_nepal_opposition,hi,test,F5,नेपाल नरेश ज्ञानेंद्र ने 14 महीने पहले लोकतांत्रिक सरकार को बर्ख़ास्त करके सत्ता अपने हाथ में ले ली थी।,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_060414_nepal_opposition,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,"Adds the opposition leader’s condition for meaningful elections, which is not represented in the current facts.",medium,"एक विपक्षी नेता के अनुसार, आम चुनाव तब तक सार्थक नहीं होंगे जब तक माओवादियों को अहिंसक राजनीति में शामिल नहीं किया जाता।",S12
+hi_060414_nepal_opposition,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050205_brazil_samba,hi,test,F1,ब्राज़ील में हर साल फरवरी के महीने में पांच दिनों तक चलने वाले सांबा नृत्य और परेड का उत्सव दुनिया में सबसे अधिक लोकप्रिय है।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] ब्राज़ील में हर साल फरवरी के महीने में पांच दिनों तक चलने वाले सांबा नृत्य और परेड का उत्सव दुनिया में सबसे अधिक लोकप्रिय है.
+[S2] इसकी शुरुआत करते हुए रियो डि जेनारियो के मेयर सेजार मेया ने प्रतीकस्वरुप शहर की चाबियां कार्निवल के राजा को सौपी.
+[S3] अब अगले चार दिन शहर होगा, कार्निवल होगा, सांबा होगा, लड़कियां होगी, परेड होगा, संगीत और नृत्य का शमां बंधा रहेगा.
+[S4] मेयर ने ब्राज़ीली लोगों और हज़ारों की संख्या में जमा हुए विदेशियों से कार्निवल का लुत्फ़ उठाने को कहा.
+[S5] उत्सव के दौरान सुरक्षित सेक्स को बढ़ावा देने के लिए मेयर ने रोचक अपील करते हुए कहा कि कार्निवल का आधिकारिक पहनावा कॉंडोम है.
+[S6] सरकार ने एड्स का प्रसार रोकने के लिए कार्निवल के पूरे हफ्ते के दौरान पूरे देश में मुफ्त कॉंडोम बांटने की घोषणा कर दी है.
+[S7] इसके अलावा सरकार ने एड्स से बचाव के लिए कई और क़दम भी उठाए हैं.
+[S8] ब्राज़ील का यह रियो कार्निवल दुनिया भर में लोकप्रिय है और इसे देखने लाखों की संख्या में पर्यटक इस मौसम में रियो पहुंचते हैं.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050205_brazil_samba,hi,test,F2,रियो डि जेनारियो के मेयर सेजार मेया ने प्रतीकस्वरुप शहर की चाबियां कार्निवल के राजा को सौंपी।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050205_brazil_samba,hi,test,F3,मेयर ने ब्राज़ीली लोगों और हज़ारों की संख्या में जमा हुए विदेशियों से कार्निवल का लुत्फ़ उठाने को कहा।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050205_brazil_samba,hi,test,F4,सरकार ने एड्स का प्रसार रोकने के लिए कार्निवल के पूरे हफ्ते के दौरान पूरे देश में मुफ्त कॉंडोम बांटने की घोषणा कर दी है।,S6,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S6,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050205_brazil_samba,hi,test,F5,ब्राज़ील का यह रियो कार्निवल दुनिया भर में लोकप्रिय है और इसे देखने लाखों की संख्या में पर्यटक इस मौसम में रियो पहुंचते हैं।,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050205_brazil_samba,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050205_brazil_samba,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050404_kashmir_dryrun,hi,test,F1,चरमपंथियों ने धमकी दी है कि श्रीनगर-मुज़फ़्फ़राबाद बस सेवा से यात्रा करना ख़तरे से ख़ाली नहीं है और यह बस सेवा कश्मीर की आज़ादी के अभियान से भटकाव है।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] चरमपंथियों ने धमकी दी है कि इस सेवा से यात्रा करना ख़तरे से ख़ाली नहीं है, उनका कहना है कि ""यह बस सेवा कश्मीर की आज़ादी के अभियान से भटकाव है."" सोमवार को सात अप्रैल को चलने वाली श्रीनगर-मुज़फ़्फ़राबाद बस की यात्रा के लिए बारामूला से कमान पुल के बीच कड़ी सुरक्षा के बीच पूर्वाभ्यास किया गया.
+[S2] जम्मू कश्मीर के डीआईजी राज एयाज़ अली ने इस पूर्वाभ्यास के बारे में पत्रकारों को जानकारी देते हुए बताया कि अभ्यास सफलतापूर्वक पूरा कर लिया गया.
+[S3] पहले यह पूर्वाभ्यास श्रीनगर से कमान पुल तक किया जाना था लेकिन व्यावहारिक कारणों से इस अभ्यास का रास्ता छोटा कर दिया गया, कमान पुल भारतीय कश्मीर का उड़ी सेक्टर का आख़िरी चेक नाका है.
+[S4] अधिकारियों का कहना है कि मंगलवार को एक बार फिर इस बस यात्रा का रिहर्सल किया जाएगा, 18 मार्च को भी एक बार पूर्वाभ्यास किया जा चुका है.
+[S5] सात अप्रैल को प्रधानमंत्री मनमोहन सिंह श्रीनगर के शेरे कश्मीर स्टेडियम से श्रीनगर-मुज़फ़्फ़राबाद बस को हरी झंडी दिखाकर रवाना करेंगे.
+[S6] श्रीनगर से दो बसों में 29 लोग मुज़फ़्फ़राबाद जा रहे हैं, एक मिनी बस में 19 लोगों के बैठने की व्यवस्था है और इन दोनों बसों को कड़ी सुरक्षा के बीच ले जाया जाएगा.
+[S7] धमकी इस बीच चरमपंथियों की धमकी का असर इस बस यात्रा पर पड़ता दिखाई दे रहा है, चरमपंथियों ने लोगों को चेतावनी दी है कि वे इस में यात्रा न करें.
+[S8] श्रीनगर से बीबीसी हिंदी डॉट कॉम के संवाददाता विनोद वर्मा का कहना है कि धमकियों की वजह से यात्रियों में भय है और कुछ यात्रियों ने अपनी योजना रद्द भी कर दी है.
+[S9] बस यात्रियों के नामों की सूची जम्मू-कश्मीर प्रशासन की ओर से जारी होने से पहले चरमपंथियों ने मीडिया में बाँट दिया था.
+[S10] चरमपंथियों के पास यात्रियों की सूची, पूरा पता और फ़ोन नंबर होने के कारण लोगों में काफ़ी दहशत है.
+[S11] भारत के प्रधानमंत्री, सेनाध्यक्ष और कई वरिष्ठ अधिकारी लोगों को आश्वस्त कर रहे हैं कि उनकी सुरक्षा का पूरा ध्यान रखा जाएगा.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050404_kashmir_dryrun,hi,test,F2,सात अप्रैल को चलने वाली श्रीनगर-मुज़फ़्फ़राबाद बस की यात्रा के लिए सोमवार को बारामूला से कमान पुल के बीच कड़ी सुरक्षा के बीच पूर्वाभ्यास किया गया।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050404_kashmir_dryrun,hi,test,F3,सात अप्रैल को प्रधानमंत्री मनमोहन सिंह श्रीनगर के शेरे कश्मीर स्टेडियम से श्रीनगर-मुज़फ़्फ़राबाद बस को हरी झंडी दिखाकर रवाना करेंगे।,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050404_kashmir_dryrun,hi,test,F4,"श्रीनगर से दो बसों में 29 लोग मुज़फ़्फ़राबाद जा रहे हैं, जिसमें एक मिनी बस में 19 लोगों के बैठने की व्यवस्था है।",S6,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S6,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050404_kashmir_dryrun,hi,test,F5,चरमपंथियों द्वारा बस यात्रियों के नामों की सूची जम्मू-कश्मीर प्रशासन की ओर से जारी होने से पहले मीडिया में बाँट दी गई थी।,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050404_kashmir_dryrun,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,"Captures the effect of threats on intended passengers, not covered by the current facts.",medium,चरमपंथियों की धमकियों के कारण यात्रियों में डर था और कुछ यात्रियों ने अपनी यात्रा की योजना रद्द कर दी।,S8
+hi_050404_kashmir_dryrun,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_061207_sbi_israel,hi,test,F1,बैंक को अभी रिटेल कारोबार शुरू करने का लाइसेंस नहीं मिला है इसलिए इस शाखा में मुख्य रूप से वाणिज्यिक कामकाज होगा।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] बैंक को अभी रिटेल कारोबार शुरू करने का लाइसेंस नहीं मिला है इसलिए अभी इस शाखा में मुख्य रुप से वाणिज्यिक कामकाज होगा.
+[S2] इस शाखा की प्रभारी (सीइओ) सुश्री शशिकला ने तेल अवीव से बीबीसी को बताया कि उनका बैंक भारत और इसराइल के बढ़ते व्यापार का लाभ उठाना चाहता है.
+[S3] भारत और इसराइल के बीच का व्यापार तेज़ी से बढ़ रहा है.
+[S4] 1992 में ये सिर्फ बीस करोड़ डॉलर के लगभग था जो कि आज बढ़कर करीब 2.5 अरब डॉलर हो गया है.
+[S5] अगले दो सालों मे ये संख्या 5 अरब हो जाने की संभावना है.
+[S6] शशिकला कहती हैं, “दोनो देशों की सरकारो के बीच 2003 में एक सहमति भी हुई थी कि एक दूसरे के देश में बैंकों की शाखाएँ खोलने चाहिए.
+[S7] तो भारतीय स्टेट बैंक ने इसका फायदा उठाना चाह रही है."" भारत और इसराइल के बीच व्यापार का एक बड़ा हिस्सा हीरों के कारोबार का है.
+[S8] शशिकला के अनुसार इसराइल के हीरा उद्योग को बहुत कम वित्तीय सहायता मिल पाता है और उनका बैंक इस कमी को पूरा करने में सहयोग देगा.
+[S9] “हीरा उद्योग को वित्तीय सहायता प्रदान करने में हमें 30 साल का अनुभव है.
+[S10] मुम्बई में हमारी एक शाखा सिर्फ यही काम देखती है.
+[S11] और हमें पूरा विश्वास है कि हम इसराइल भी इस काम में सफल हो सकेंगे."" शशिकला ने कहा कि दोनो देशो के बीच दूसरे क्षेत्रों में भी कारोबार बढ़ रहा है जिनमें टेक्नॉलोजी, कपड़ा उद्योग, केमिकल्स, सॉफ्टवेयर और बायोटेक्नॉलोजी जैसे क्षेत्र प्रमुख हैं.
+[S12] इससे उनके बैंक को भी ज्यादा कारोबार मिलेगा.
+[S13] भारतीय स्टेट बैंक की 29 देशों में 67 शाखाएँ हैं.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_061207_sbi_israel,hi,test,F2,इस शाखा की प्रभारी (सीइओ) सुश्री शशिकला हैं।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_061207_sbi_israel,hi,test,F3,भारत और इसराइल के बीच का व्यापार 1992 में लगभग बीस करोड़ डॉलर था जो बढ़कर करीब 2.5 अरब डॉलर हो गया है।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_061207_sbi_israel,hi,test,F4,भारत और इसराइल के बीच व्यापार का एक बड़ा हिस्सा हीरों के कारोबार का है।,S7,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S7,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_061207_sbi_israel,hi,test,F5,हीरा उद्योग को वित्तीय सहायता प्रदान करने में बैंक को 30 साल का अनुभव है।,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_061207_sbi_israel,hi,test,F6,भारतीय स्टेट बैंक की 29 देशों में 67 शाखाएँ हैं।,S13,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S13,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_061207_sbi_israel,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_061207_sbi_israel,hi,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_120816_pak_shia_ak,hi,test,F1,पाकिस्तान के मनसेहरा ज़िले में रावलपिंडी से गिलगित जा रही एक बस को रोककर लोगों को जबरन नीचे उतारा गया और मार डाला गया।,"S1,S2",False,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] पाकिस्तान के शिया अपने ऊपर हमलों को रोकने में सरकार पर नाकाम रहने का आरोप लगाते हैं हमला राजधानी इस्लामाबाद से 160 किलोमीटर उत्तर मनसेहरा ज़िले में हुआ.
+[S2] बताया गया है कि एक सुदूर पहाड़ी इलाक़े में हथियारबंद लोगों ने रावलपिंडी से गिलगित जा रही बस को रोका और लोगों को जबरन नीचे उतारकर मार डाला.
+[S3] अधिकारियों के अनुसार हमले में लोगों को या तो गोली चलाकर या गला काटकर मारा गया.
+[S4] समाचार एजेंसी एएफ़पी के अनुसार मनसेहरा के एक अधिकारी ख़ालिद ओमरज़ई ने बताया, ""वर्दी पहने हुए 10 से 12 लोगों ने बस को रोक लोगों को जबरन नीचे उतारा..फिर उनके कागजात जाँच करने के बाद उन्होंने उनपर गोलियाँ चलानी शुरू कर दीं."" पुलिस ने एएफ़पी को बताया कि बंदूकधारियों ने नकाब लगाया हुआ था.
+[S5] संवाददाताओं के अनुसार शिया बहुल गिलगित एक लोकप्रिय पर्यटक स्थल है मगर हाल के महीनों में वहाँ जातीय तनाव बढ़ा है.
+[S6] गिलगित पाकिस्तान के उत्तरी ज़िले गिलगित-बालिस्तान की राजधानी है और इसे काराकोरम और हिमालय पर्वत श्रृंखला का द्रार बताया जाता है.
+[S7] हमले ""वर्दी पहने 10 से 12 लोगों ने बस को रोक लोगों को जबरन नीचे उतारा..फिर उनके कागजात जाँच करने के बाद उन्होंने उनपर गोलियाँ चलानी शुरू कर दीं"" ख़ालिद ओमरज़ई, स्थानीय अधिकारी उत्तरी पाकिस्तान में पहले भी इस तरह से हमले होते रहे हैं जिनमें कई के पीछे सुन्नी चरमपंथियों का हाथ बताया जाता रहा है.
+[S8] हिंसा की ऐसी घटनाओं में अब तक सैकड़ों लोग मारे जा चुके हैं.
+[S9] अधिकतर हमले उत्तरी इलाक़ों में और बलूचिस्तान सूबे में हुए हैं.
+[S10] फ़रवरी में ऐसी ही घटना में उत्तरी ज़िले कोहिस्तान में एक बस पर हमला कर 18 शिया यात्रियों को मार डाला गया था.
+[S11] उससे पूर्व, पिछले साल सितंबर मे बलोचिस्तान में प्रतिबंधित सु्न्नी चरमपंथी संगठन लश्करे झांगवी के बंदूकधारियों ने एक बस को रोककर 26 शिया श्रद्धालुओं को मार डाला था.
+[S12] शिया और दूसरे अल्पसंख्यक समुदायों का कहना है कि ऐसी हिंसाओं में लिप्त रहनेवाले लोगों या या लश्करे झांगवी जैसे संगठनों के खिलाफ़ शायद ही कभी कार्रवाई होती है.
+[S13] पंजाबी बहुल गुट लश्करे झांगवी का संबंध 2002 में अमरीकी पत्रकार डेनियल पर्ल की हत्या और दूसरे हमलों से बताया जाता है, ख़ासतौर से कराची में हुए हमलों से.
+[S14] अल्पसंख्यकों पर हमले के अलावा अल क़ायदा और तालिबान से जुड़े या प्रभावित रहनेवाले सुन्नी चरमपंथी अक्सर उत्तरी पाकिस्तान में सरकारी और सुरक्षा ठिकानों पर हमले करते हैं.
+[S15] पाकिस्तान में शियाओं की आबादी लगभग 20% है.
+[S16] दोनों समुदायों के बीच हिंसा 80 के दशक से ही होती रही है.
+[S17] इससे जुड़ी और सामग्रियाँ इसी विषय पर और पढ़ें",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,"S1,S2","The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_120816_pak_shia_ak,hi,test,F2,वर्दी पहने हुए 10 से 12 नकाबपोश लोगों ने कागजात जाँच करने के बाद बस में सवार लोगों पर गोलियाँ चलानी शुरू कर दीं।,S4,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate_with_evidence_id_fix,"S4,S5","The claim includes both the number/uniform detail and the masked-face detail; S5 supplies the latter. The claim appears supported, but the human reviewer must confirm.",medium,,
+hi_120816_pak_shia_ak,hi,test,F3,अधिकारियों के अनुसार हमले में लोगों को या तो गोली चलाकर या गला काटकर मारा गया।,S3,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,S3,"The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_120816_pak_shia_ak,hi,test,F4,पाकिस्तान के शिया अपने ऊपर हमलों को रोकने में सरकार पर नाकाम रहने का आरोप लगाते हैं।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_120816_pak_shia_ak,hi,test,F5,उत्तरी पाकिस्तान में पहले भी इस तरह के हमले होते रहे हैं जिनमें कई के पीछे सुन्नी चरमपंथियों का हाथ बताया जाता रहा है।,S7,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,S7,"The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_120816_pak_shia_ak,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_120816_pak_shia_ak,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F1,रूपेश (@RoopeshSays) ने टीम इंडिया का शुक्रिया अदा किया और कहा कि वे अभी भी टीम से प्यार करते हैं तथा टीम बहुत ताक़त से खेली।,"S2,S3,S4",True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] सोशल मीडिया पर वर्ल्ड कप के इस हाई वोल्टेज सेमीफ़ाइनल मैच को लेकर कमेंट्स की बाढ़ आ गई है.
+[S2] भारतीयों को ढाढस बँधाते हुए रूपेश (@RoopeshSays) लिखते हैं- शुक्रिया टीम इंडिया.
+[S3] मैं अब भी आपको प्यार करता हूँ.
+[S4] मैं जानता हूँ आप बहुत ताक़त से खेले.
+[S5] गुड लक.
+[S6] ऑल द बेस्ट वेस्टइंडीज़ और इंग्लैंड.
+[S7] मेहर तरार (@MehrTarar) लिखती हैं – वेस्टइंडीज़ को उनकी शानदार जीत के लिए ज़ोरदार बधाई..
+[S8] फ़ाइनल के लिए मुबारकबाद.
+[S9] भारत, आपके लिए ये बदकिस्मती है.
+[S10] ये क्रिकेट है, फिर कभी.
+[S11] वहीं ब्रम्बी मैटा (@brumbyOz ) लिखते हैं- वेस्टइंडीज़ की कितनी शानदार परफ़ॉर्मेंस है.
+[S12] लंबे समय बाद इतना बढ़िया खेल.
+[S13] भारत को उस भीड़ के सामने हराना कमाल था.
+[S14] समाप्त उन्होंने ही आगे यह भी लिखा है- भारत चैंपियनों की तरह खेला, केवल वेस्टइंडीज़ बेहतर खेला.
+[S15] जबकि बिस्माह मेहमूद (@bissmahmehmud) ने कहा कि भारत ने मैच का पाकिस्तानीकरण कर दिया.
+[S16] वहीं राजन सरकार (@razan_acharya) ने ताज्जुब जताया – ये क्या था?
+[S17] तो शुभम मोरे (@shubhammore9793) कहते हैं – टीम इंडिया बहुत अच्छा खेली.
+[S18] आप जीतें या हारें, हम आपको प्यार करते हैं.
+[S19] ऑल द बेस्ट इंग्लैंड और वेस्टइंडीज़ हरीश चौधरी (@chaudaryharish1) ने इसे पाकिस्तान से जोड़ते हुए कहा – पाकिस्तान को ख़ुशी वेस्टइंडीज़ के जीतने से नहीं, इंडिया के हारने से हो रही है!
+[S20] हाहाहा, वेस्टइंडीज़ आप अच्छा खेले.
+[S21] अर्पित खैरकर (‏@arpit_khairkar) ने लिखा – भारत के लिए यह सबसे बुरा दिन था.
+[S22] हम वेस्टइंडीज़ के ख़िलाफ़ बुरी तरह हारे.
+[S23] जबकि दिनकर खंडेलवाल (@tweetdinkar) ने ट्वीट किया है – चिंता मत करो.
+[S24] हम मैच एक आदमी की वजह से हारे हैं.
+[S25] वह है कोलंबस.
+[S26] उसने भारत के बजाय वेस्टइंडीज़ को खोजा था.
+[S27] (बीबीसी हिन्दी के एंड्रॉएड ऐप के लिए आप यहां क्लिक कर सकते हैं.
+[S28] आप हमें फ़ेसबुक और ट्विटर पर फ़ॉलो भी कर सकते हैं.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S2,S3,S4",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F2,मेहर तरार (@MehrTarar) ने वेस्टइंडीज़ को उनकी शानदार जीत और फ़ाइनल के लिए मुबारकबाद दी तथा भारत के लिए इसे बदकिस्मती बताया।,"S7,S8,S9",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S7,S8,S9",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F3,"ब्रम्बी मैटा (@brumbyOz) ने लिखा कि भारत चैंपियनों की तरह खेला, लेकिन वेस्टइंडीज़ बेहतर खेला।",S14,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S14,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F4,बिस्माह मेहमूद (@bissmahmehmud) ने कहा कि भारत ने मैच का पाकिस्तानीकरण कर दिया।,S15,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S15,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F5,"हरीश चौधरी (@chaudaryharish1) ने कहा कि पाकिस्तान को ख़ुशी वेस्टइंडीज़ के जीतने से नहीं, बल्कि इंडिया के हारने से हो रही है।",S19,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S19,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F6,दिनकर खंडेलवाल (@tweetdinkar) ने ट्वीट किया कि हम मैच कोलंबस की वजह से हारे हैं क्योंकि उसने भारत के बजाय वेस्टइंडीज़ को खोजा था।,"S24,S25,S26",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S24,S25,S26",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_160331_t20_cricket_india_westindies_social_aj,hi,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_040328_missindia,hi,test,F1,मुंबई की 22 वर्षीय लक्ष्मी पंडित को प्रतियोगिता में दूसरा स्थान मिला।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] उन्होंने फ़ेमिना मिस इंडिया प्रतियोगिता में 28 सुंदरियों को पछाड़ा है.
+[S2] शनिवार रात मुंबई में हुए फ़ाइनल दौर में मुंबई की ही 22 वर्षीय लक्ष्मी पंडित को दूसरा स्थान मिला.
+[S3] इसी सौंदर्य प्रतियोगिता से मिस इंडिया और मिस यूनिवर्स में जाने वाली प्रतियोगियों का फ़ैसला होता है.
+[S4] पहले नंबर पर रहने वाली सुंदरी को मिस यूनिवर्स और दूसरे नंबर पर रहने वाली प्रतियोगी को मिस वर्ल्ड प्रतियोगिता में भारत का प्रतिनिधित्व करने का मौक़ा मिलता है.
+[S5] तीसरा स्थान और मिस इंडिया अर्थ टाइटल मिला मुंबई की ही 20 वर्षीय सयाली भगत को.
+[S6] सर्वोच्च पाँच प्रतियोगियों में कोलकाता की ज्योति ब्राह्मिण और चेन्नई की सिमरन चंडोक शामिल थीं.
+[S7] टाइब्रेकर सवाल का जवाब देकर पहला स्थान पाने वाली तनुश्री पेशेवर स्टेज कलाकार हैं.
+[S8] इस वक़्त वह पुणे में बी.कॉम की पढ़ाई कर रही हैं.
+[S9] प्रतियोगिता के निर्णायकों में प्रमुख थे- संजय दत्त, फ़रदीन ख़ान, सैफ़ अली ख़ान, बिपासा बसु, फ़राह ख़ान, सोनू निगम और रितु बेरी.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_040328_missindia,hi,test,F2,पहले नंबर पर रहने वाली सुंदरी को मिस यूनिवर्स प्रतियोगिता में भारत का प्रतिनिधित्व करने का मौक़ा मिलता है।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_040328_missindia,hi,test,F3,तीसरा स्थान और मिस इंडिया अर्थ टाइटल मुंबई की ही 20 वर्षीय सयाली भगत को मिला।,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_040328_missindia,hi,test,F4,सर्वोच्च पाँच प्रतियोगियों में कोलकाता की ज्योति ब्राह्मिण और चेन्नई की सिमरन चंडोक शामिल थीं।,S6,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S6,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_040328_missindia,hi,test,F5,तनुश्री पेशेवर स्टेज कलाकार हैं और इस वक़्त वह पुणे में बी.कॉम की पढ़ाई कर रही हैं।,"S7,S8",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S7,S8",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_040328_missindia,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_040328_missindia,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050913_gaza_withdrawal,hi,test,F1,महमूद अब्बास ने टेलीविज़न पर संबोधन में चेतावनी दी कि आज के बाद अशांति को बर्दाश्त नहीं किया जाएगा।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] टेलीविज़न पर संबोधन में महमूद अब्बास ने चेतावनी देते हुए कहा कि आज के बाद अशांति को बर्दाश्त नहीं किया जाएगा.
+[S2] महमूद अब्बास ने कहा, "" कोई भी क़ानून से ऊपर नहीं है."" उनके इस संबोधन को चरमपंथियों के लिए एक चेतावनी के रूप में देखा जा रहा है जो उनके सत्ताधिकार को चुनौती देने की कोशिश कर रहे हैं.
+[S3] महमूद अब्बास ने इसराइल से भी कहा कि वह पश्चिमी तट और पूर्वी येरूशलम से भी अपना क़ब्ज़ा हटाए.
+[S4] महमूद अब्बास ने कहा, ""आज गज़ा, कल पश्चिमी तट और येरूशलम."" दूसरी तरफ़ ग़ज़ा पट्टी में ख़ाली यहूदी बस्ती नीव डेकालिम में ख़ाली पड़े घरों में सैकड़ों फ़लस्तीनियों ने घुसने की कोशिश की, हालाँकि फ़लस्तीनी अधिकारियों ने उन्हें रोकने की बहुत कोशिश की लेकिन नाकाम रहे.
+[S5] बहुत से लोग ख़ाली पड़े घरों में पड़ा सामान भी उठा कर ले गए.
+[S6] लेकिन पुलिस के गोली चलाने के बावजूद भीड़ को सामान वग़ैरा उठाने से नहीं रोका जा सका.
+[S7] ग़ज़ा पट्टी और मिस्र के बीच की सीमा रेखा वाले क्षेत्र में भी कुछ गड़बड़ी देखी गई.
+[S8] हज़ारों फ़लस्तीनी सिगरेट, दवाइयाँ वग़ैरा सस्ते दामों पर ख़रीदने के लिए बसों में बैठकर मिस्र की तरफ़ चले गए, सुरक्षा बलों को उन्हें रोकने के लिए ख़ासी मशक्कत करनी पड़ी.
+[S9] बाद में फ़लस्तीनी प्रशासन ने स्थानीय समय के अनुसार आधी रात से सीमा चौकी को बंद करने का ऐलान किया.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050913_gaza_withdrawal,hi,test,F2,महमूद अब्बास ने कहा कि कोई भी क़ानून से ऊपर नहीं है।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050913_gaza_withdrawal,hi,test,F3,महमूद अब्बास ने इसराइल से पश्चिमी तट और पूर्वी येरूशलम से अपना क़ब्ज़ा हटाने को कहा।,S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S3,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050913_gaza_withdrawal,hi,test,F4,ग़ज़ा पट्टी में ख़ाली यहूदी बस्ती नीव डेकालिम के ख़ाली पड़े घरों में सैकड़ों फ़लस्तीनियों ने घुसने की कोशिश की।,S4,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,S4,"The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+hi_050913_gaza_withdrawal,hi,test,F5,हज़ारों फ़लस्तीनी सिगरेट और दवाइयाँ सस्ते दामों पर ख़रीदने के लिए बसों में बैठकर मिस्र की तरफ़ चले गए।,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050913_gaza_withdrawal,hi,test,F6,फ़लस्तीनी प्रशासन ने स्थानीय समय के अनुसार आधी रात से सीमा चौकी को बंद करने का ऐलान किया।,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050913_gaza_withdrawal,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050913_gaza_withdrawal,hi,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_051006_reservation_ap,hi,test,F1,"बुधवार को पारित इस विधेयक का समर्थन भारतीय जनता पार्टी के अलावा सभी राजनीतिक दलों ने किया, जबकि भाजपा ने सदन से वॉकआउट किया।",S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] ये आरक्षण परिवार की आर्थिक स्थिति के आधार पर मिलेगा.
+[S2] बुधवार को पारित इस विधेयक का भारतीय जनता पार्टी के अलावा सभी राजनीतिक दलों ने समर्थन किया लेकिन भाजपा ने सदन से वॉकआउट किया.
+[S3] इस विधेयक का तेलुगू देशम पार्टी, सीपीआई और सीपीएम ने समर्थन किया.
+[S4] उनका कहना था कि मुसलमानों के सामाजिक और शैक्षिक पिछड़ेपन को देखते हुए उन्हें आरक्षण की सख्त ज़रूरत है.
+[S5] भाजपा विधायक दल के नेता जी किशन रेड्डी ने इस विधेयक को असंवैधानिक क़रार दिया और कहा कि इसके पीछे वोट बैंक की राजनीति है.
+[S6] उनका कहना है कि धर्म के आधार पर आरक्षण से समाज बंट जाएगा.
+[S7] भाजपा नेता का कहना था कि यह आरक्षण सुप्रीम कोर्ट के उस भावना के भी ख़िलाफ़ है जिसमें आरक्षण की अधिकतम सीमा 50 प्रतिशत निर्धारित करने की बात कही गई थी.
+[S8] यह विधयेक इस साल जून में जारी उस अध्यादेश का स्थान लेगा जिस राज्यपाल सुशील कुमार शिंदे ने जारी किया था.
+[S9] सोमवार को इस विधेयक को ग्रामीण विकास मंत्री डी श्रीनिवास ने पेश किया.
+[S10] उनके पास पिछड़ी जातियों के कल्याण की अतिरिक्त ज़िम्मेदारी है.
+[S11] 2004 में आँध्र विधानसभा चुनावों के दौरान कांग्रेस ने वादा किया था कि अगर वह सत्ता में आती है तो मुसलमानों के लिए पांच प्रतिशत आरक्षण लागू किया जाएगा.
+[S12] सत्ता में आने के बाद कांग्रेस सरकार ने मुसलमानों के लिए आरक्षण लागू करने का अध्यादेश भी जारी करवा दिया था.
+[S13] आँध्र प्रदेश के मुख्यमंत्री राजशेखर रेड्डी का कहना है कि उनकी सरकार मुसलमानों को आरक्षण का लाभ पहुंचाने के प्रति हमेशा प्रतिबद्ध रही है.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_051006_reservation_ap,hi,test,F2,"टीडीपी (तेलुगू देशम पार्टी), सीपीआई और सीपीएम ने इस विधेयक का समर्थन किया।",S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,merge_candidate_with_F1,S3,This names parties already covered by F1’s broader statement that all parties except BJP supported the bill. Consider merging the party names into F1 if keeping the set to 4–6 distinct facts.,medium,,
+hi_051006_reservation_ap,hi,test,F3,भाजपा विधायक दल के नेता जी किशन रेड्डी ने इस विधेयक को असंवैधानिक करार दिया और कहा कि इसके पीछे वोट बैंक की राजनीति है।,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_051006_reservation_ap,hi,test,F4,यह विधेयक इस साल जून में जारी उस अध्यादेश का स्थान लेगा जिसे राज्यपाल सुशील कुमार शिंदे ने जारी किया था।,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_051006_reservation_ap,hi,test,F5,सोमवार को इस विधेयक को ग्रामीण विकास मंत्री डी श्रीनिवास ने पेश किया।,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_051006_reservation_ap,hi,test,F6,2004 के आँध्र विधानसभा चुनावों के दौरान कांग्रेस ने वादा किया था कि सत्ता में आने पर मुसलमानों के लिए पाँच प्रतिशत आरक्षण लागू किया जाएगा।,S11,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S11,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_051006_reservation_ap,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,This is a central eligibility condition missing from the current suggestions. The set may need merging to stay within 4–6 facts.,medium,इस विधेयक के तहत आरक्षण परिवार की आर्थिक स्थिति के आधार पर दिया जाना था।,S1
+hi_051006_reservation_ap,hi,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F1,"शाह सलमान के शासन के इस पहले बजट में 608 अरब रियाल (162 अरब डॉलर) का राजस्व मिलने की बात कही गई है, जो अधिकारियों की उम्मीदों से 15 फीसदी कम है।",S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] शाह सलमान के शासन के इस पहले बजट में 608 अरब रियाल (162 अरब डॉलर) का राजस्व मिलने की बात कही गई है, जो अधिकारियों की उम्मीदों से 15 फीसदी कम है.
+[S2] मौजूदा साल में खर्च 975 अरब रियाल है जो अनुमान से क़रीब 13 फीसदी ज़्यादा है.
+[S3] वित्त मंत्रालय ने कहा है कि वह घाटे को पूरा करने के लिए ईंधन के लिए दी जाने वाली सब्सिडी में कटौती करेगा.
+[S4] अधिकारियों के मुताबिक कुछ मामलों में पेट्रोल की कीमतें 50 फीसदी तक बढ़ सकती हैं, हालांकि फिर भी अंतरराष्ट्रीय मानकों के मुताबिक ये कम ही रहेंगी.
+[S5] समाप्त सऊदी अरब में डीजल, बिजली और पानी की कीमतें भी बढ़ेंगी.
+[S6] शाह सलमान के मुताबिक ये बजट ऐसे समय में आया है जब कच्चे तेल की कीमतों में गिरावट आई है और आर्थिक, क्षेत्रीय और अंतरराष्ट्रीय वित्तीय चुनौतियां मौजूद हैं जिनके चलते वैश्विक अर्थव्यवस्था को भी मुश्किलों का सामना करना पड़ रहा है.
+[S7] उन्होंने पड़ोसी देशों में भी अस्थिरता का हवाला दिया है.
+[S8] कच्चे तेल की कीमतें तेज़ी से गिरी हैं.
+[S9] ये मार्च 2012 में 125 डॉलर प्रति बैरल के अपने उच्चतम स्तर से घटकर अब मात्र 37.18 डॉलर तक पहुंच गया है.
+[S10] सऊदी अरब के मुताबिक तेल से मिलने वाले उसके राजस्व में 23 फीसदी की कमी आई है.
+[S11] (बीबीसी हिन्दी के एंड्रॉएड ऐप के लिए यहां क्लिक करें.
+[S12] आप हमें फ़ेसबुक और ट्विटर पर भी फ़ॉलो कर सकते हैं.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F2,मौजूदा साल में खर्च 975 अरब रियाल है जो अनुमान से क़रीब 13 फीसदी ज़्यादा है।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F3,वित्त मंत्रालय ने कहा है कि वह घाटे को पूरा करने के लिए ईंधन के लिए दी जाने वाली सब्सिडी में कटौती करेगा।,S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S3,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F4,"कुछ मामलों में पेट्रोल की कीमतें 50 फीसदी तक बढ़ सकती हैं, हालांकि फिर भी अंतरराष्ट्रीय मानकों के मुताबिक ये कम ही रहेंगी।",S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F5,कच्चे तेल की कीमतें मार्च 2012 में 125 डॉलर प्रति बैरल के अपने उच्चतम स्तर से घटकर अब मात्र 37.18 डॉलर तक पहुंच गईं हैं।,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F6,सऊदी अरब के मुताबिक तेल से मिलने वाले उसके राजस्व में 23 फीसदी की कमी आई है।,S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_151229_saudi_arabia_budget_oil_rp,hi,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_080829_abhinav_angry,hi,test,F1,अभिनव बिंद्रा ने बीजिंग ओलंपिक में 10 मीटर एयर राइफ़ल प्रतियोगिता में स्वर्ण पदक हासिल किया।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] बीजिंग ओलंपिक में अभिनव बिंद्रा ने 10 मीटर एयर राइफ़ल प्रतियोगिता में स्वर्ण पदक हासिल किया.
+[S2] उन्होंने टाइम्स ऑफ़ इंडिया से बातचीत में कहा- ज़्यादातर अधिकारियों के प्रति भारतीय एथलीटों के मन में कोई सम्मान नहीं है.
+[S3] अभिनव बिंद्रा ने कहा कि भारत को खेल शक्ति बनाने के लिए कोई जादुई हल नहीं है.
+[S4] उन्होंने कहा, ""अगर हम ओलंपिक में दस या ज़्यादा पदक जीतना चाहते हैं तो हमें अभी से 2016 के ओलंपिक को ध्यान में रखना होगा और तैयारी आज से करनी पड़ेगी."" लेकिन अभिनव खेल संघ के रवैए से नाराज़ हैं.
+[S5] उन्होंने कहा कि खेल संघों के पास कोई दूरदृष्टि नहीं है और उन्हें नहीं लगता कि वे बदलने वाला है.
+[S6] नाराज़गी अभिनव ने कहा कि ये भारतीय ओलंपिक संघ का काम है कि वो एथलीटों को तैयार करे लेकिन उसने कुछ नहीं किया है.
+[S7] बिंद्रा ने टाइम्स ऑफ़ इंडिया से बातचीत में ये सारी बातें कही.
+[S8] अभिनव बिंद्रा को टाइम्स ऑफ़ इंडिया ने अपने शुक्रवार के अंक का संपादन करने के लिए बुलाया.
+[S9] भारतीय खेल अधिकारियों और संघ से नाराज़ अभिनव ने यहाँ तक कहा कि खिलाड़ी अधिकारियों से अच्छा संबंध बना कर रखते हैं क्योंकि तभी वे बचे रह सकते हैं.
+[S10] उन्होंने कहा, ""'टीम से साथ यात्रा करने वाले ज़्यादातर अधिकारी और कथित प्रशिक्षक खेल के बारे में कुछ नहीं जानते.
+[S11] खिलाड़ी इसके बारे में इसलिए बात नहीं करते क्योंकि उनका करियर दाँव पर लगा होता है."" अभिनव ने यह भी बताया कि उन्हें जर्मनी स्थित ट्रेनिंग बेस से बीजिंग जाने के लिए ख़ुद ही पैसा देना पड़ा क्योंकि ओलंपिक अधिकारियों ने पैसे देने से इनकार कर दिया.
+[S12] अभिनव बिंद्रा ने क्रिकेट के पीछे पागल भारतीय मीडिया को भी आड़े हाथों लिया और कहा कि ओलंपिक खेलों को उतना प्रचार नहीं मिलता जितना उन्हें मिलना चाहिए.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_080829_abhinav_angry,hi,test,F2,टाइम्स ऑफ़ इंडिया से बातचीत में अभिनव बिंद्रा ने कहा कि ज़्यादातर अधिकारियों के प्रति भारतीय एथलीटों के मन में कोई सम्मान नहीं है।,"S2,S7",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S2,S7",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_080829_abhinav_angry,hi,test,F3,अभिनव बिंद्रा ने कहा कि भारत को खेल शक्ति बनाने के लिए कोई जादुई हल नहीं है।,S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S3,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_080829_abhinav_angry,hi,test,F4,"अभिनव बिंद्रा के अनुसार, खेल संघों के पास कोई दूरदृष्टि नहीं है और उन्हें नहीं लगता कि वे बदलने वाला है।",S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_080829_abhinav_angry,hi,test,F5,अभिनव बिंद्रा को जर्मनी स्थित ट्रेनिंग बेस से बीजिंग जाने के लिए ख़ुद ही पैसा देना पड़ा क्योंकि ओलंपिक अधिकारियों ने पैसे देने से इनकार कर दिया था।,S11,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S11,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_080829_abhinav_angry,hi,test,F6,अभिनव बिंद्रा ने क्रिकेट के पीछे पागल भारतीय मीडिया को आड़े हाथों लिया और कहा कि ओलंपिक खेलों को उतना प्रचार नहीं मिलता जितना उन्हें मिलना चाहिए।,S12,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S12,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_080829_abhinav_angry,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_080829_abhinav_angry,hi,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_150422_srilanka_president_s_borther_arrested_md,hi,test,F1,महिंदा राजपक्षे की सरकार में बासिल राजपक्षे आर्थिक मंत्री रह चुके हैं।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] महिंदा राजपक्षे की सरकार में बासिल राजपक्षे आर्थिक मंत्री रह चुके हैं.
+[S2] सरकार में रहते हुए सरकारी धन के ग़लत इस्तेमाल पर पुलिस ने उनसे कई घंटे पूछताछ की जिसके बाद उन्हें हिरासत में ले लिया गया.
+[S3] ज़मानत संभव नहीं समाचार एजेंसी एएफ़पी के अनुसार बासिल राजपक्षे के वकील ने बताया है कि उन पर 'जन सपत्ति अपराध अधिनियम' के अंतर्गत आरोप लगाया गया है और इस मामले में उनकी ज़मानत होना संभव नहीं है.
+[S4] बासिल के साथ काम करने वाले दो अन्य वरिष्ठ अधिकारियों को भी गिरफ्तार कर लिया गया है.
+[S5] समाप्त तीनों पर क़रीब सात करोड़ रुपए के घपले का आरोप है जिसमें जनता के लिए आवास योजना भी शामिल हैं.
+[S6] इस साल जनवरी मे हुए चुनावों में महिंदा राजपक्षे की हार हुई थी.
+[S7] उन्हें मैत्रिपाला सिरीसेना से शिकस्त मिली थी जिन्होंने सरकार बनाते ही भ्रष्टाचार के ख़िलाफ़ मुहिम छेड़ी.
+[S8] एएफ़पी के अनुसार हार के बाद बासिल अमरीका चले गए थे.
+[S9] मंगलवार को वे श्रीलंका लौटे थे जिसके बाद पुलिस ने उनसे पूछताछ की.
+[S10] (बीबीसी हिन्दी के एंड्रॉएड ऐप के लिए यहां क्लिक करें.
+[S11] आप हमें फ़ेसबुक और ट्विटर पर फ़ॉलो भी कर सकते हैं.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_150422_srilanka_president_s_borther_arrested_md,hi,test,F2,सरकारी धन के ग़लत इस्तेमाल के आरोप में पुलिस ने बासिल राजपक्षे को पूछताछ के बाद हिरासत में ले लिया।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_150422_srilanka_president_s_borther_arrested_md,hi,test,F3,बासिल राजपक्षे पर 'जन सपत्ति अपराध अधिनियम' के तहत आरोप लगाए गए हैं और वकील के अनुसार उनकी ज़मानत संभव नहीं है।,S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S3,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_150422_srilanka_president_s_borther_arrested_md,hi,test,F4,बासिल राजपक्षे के साथ काम करने वाले दो अन्य वरिष्ठ अधिकारियों को भी गिरफ्तार किया गया है।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_150422_srilanka_president_s_borther_arrested_md,hi,test,F5,"बासिल राजपक्षे सहित तीनों पर क़रीब सात करोड़ रुपए के घपले का आरोप है, जिसमें जनता के लिए आवास योजना भी शामिल है।",S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_150422_srilanka_president_s_borther_arrested_md,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_150422_srilanka_president_s_borther_arrested_md,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050527_shia_sunni_events,hi,test,F1,"27 मई, 2005 को इस्लामाबाद की एक सूफ़ी दरगाह में हुए बम विस्फोट में कम से कम 18 लोगों की मौत हो गई।",S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] मार्च, 2004 से शिया-सुन्नी हिंसा की कुछ प्रमुख घटनाओं पर एक नज़र - शुक्रवार, 27 मई, 2005 को राजधानी इस्लामाबाद में एक सूफ़ी दरगाह में भयंकर बम विस्फोट में कम से कम 18 लोगों की मौत हो गई और अनेक घायल हो गए.
+[S2] इससे पहले एक अप्रैल, 2005 को लाहौर में मोटरसाइकिल पर सवार कुछ बंदूकधारियों ने एक शिया विद्वान की हत्या कर दी थी.
+[S3] दो लोग घायल भी हुए थे.
+[S4] बीस मार्च, 2005 को दक्षिण-पश्चिमी शहर फ़तेहपुर में एक दरगार पर बम हमले हुए थे जिनमें 39 लोगों की जानें चली गई थीं.
+[S5] उस वक़्त श्रद्धालु दरगाह पर रात का खाना खा रहे थे.
+[S6] 15 फ़रवरी, 2005 को इस्लामाबाद के निकट बड़ी इमाम दरगाह के एक सुन्नी मौलवी की गोली मारकर हत्या कर दी गई.
+[S7] उस हिंसा में कुल तीन लोग मारे थे.
+[S8] जनवरी, 2005 में पाकिस्तान के उत्तरी शहर गिलगित में एक वरिष्ठ शिया मौलवी की हत्या के बाद शिया और सुन्नियों के बीच झड़पें हुईं.
+[S9] हिंसा में 17 लोगों की मौत हो गई और गिलगित में कई सप्ताह तक कर्फ़्यू लगाया गया था.
+[S10] सात अक्तूबर, 2004 को मुल्तान में सुन्नी नेताओं के एक सम्मेलन में एक कार के ज़रिए बम विस्फोट किया गया जिसमें कम से कम 40 लोग मारे गए थे और 100 से ज़्यादा घायल हुए थे.
+[S11] उससे पहले एक अक्तूबर को कुछ संदिग्ध आत्मघाती हमलावरों ने सियालकोट में एक शिया मस्जिद पर बमों से हमला किया जिसमें कम से कम 30 लोगों की जानें चली गईं और अनेक घायल हो गए.
+[S12] हमला जुमे की नमाज़ के वक़्त किया गया था.
+[S13] 31 मई, 2004 को कराची में एक शिया मस्जिद में एक आत्मघाती हमले में 22 लोगों की मौत हो गई और 40 से ज़्यादा घायल हो गए.
+[S14] हमला शाम की नमाज़ के वक़्त किया गया.
+[S15] इस हमले से एक दिन पहले उसी इलाक़े में तालेबान समर्थक एक प्रमुख सुन्नी नेता की हत्या कर दी गई थी.
+[S16] दंगों में दो लोगों की मौत हो गई थी.
+[S17] सात मई, 2004 को कराची में एक शिया मस्जिद में जुमे की नमाज़ के वक़्त आत्मघाती हमला हुआ जिसमें 23 लोगों की जानें चली गईं और 100 से ज़्यादा घायल हो गए.
+[S18] दो मार्च, 2004 को दक्षिण-पश्चिमी शहर क्वेटा में शिया मुसलमानों के एक जुलूस पर एक आत्मघाती हमले में 48 लोगों की मौत हो गई और 150 से ज़्यादा ज़ख़्मी हो गए.
+[S19] हमलावरों ने जुलूस पर बमों से हमला किया और गोलियाँ भी चलाईं.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050527_shia_sunni_events,hi,test,F2,"1 अप्रैल, 2005 को लाहौर में बंदूकधारियों ने एक शिया विद्वान की हत्या कर दी और दो लोग घायल हुए।","S2,S3",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S2,S3",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050527_shia_sunni_events,hi,test,F3,"20 मार्च, 2005 को फ़तेहपुर में एक दरगाह पर हुए बम हमलों में 39 लोगों की जान चली गई।",S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050527_shia_sunni_events,hi,test,F4,"7 अक्तूबर, 2004 को मुल्तान में सुन्नी नेताओं के सम्मेलन में कार बम विस्फोट से कम से कम 40 लोग मारे गए और 100 से ज़्यादा घायल हुए।",S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050527_shia_sunni_events,hi,test,F5,"31 मई, 2004 को कराची की एक शिया मस्जिद में आत्मघाती हमले के दौरान 22 लोगों की मौत हुई और 40 से ज़्यादा घायल हो गए।",S13,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S13,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050527_shia_sunni_events,hi,test,F6,"2 मार्च, 2004 को क्वेटा में शिया मुसलमानों के जुलूस पर हुए आत्मघाती हमले में 48 लोगों की मौत हुई और 150 से ज़्यादा ज़ख़्मी हुए।",S18,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S18,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_050527_shia_sunni_events,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_050527_shia_sunni_events,hi,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+hi_041010_phoolwalon_ki_sair,hi,test,F1,इस साल रंग-बिरंगा पंखा उपराज्यपाल बनवारी लाल और उनकी पत्नी संतोष जोशी को पेश किया गया।,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] इस समारोह का आकर्षण हिंदू-मुस्लिम सांप्रदायिक सौहार्द का प्रतीक रंग-बिरंगा पंखा जो इस साल उपराज्यपाल बनवारी लाल और उनकी पत्नी संतोष जोशी को पेश किया गया.
+[S2] फूलवालों का काफिला लाल किले से इत्र और फूलों की सुगंध बिखेरता हुआ 32 किलोमीटर की दूरी तय करके महरौली स्थित कुतुब मीनार के करीब ख्वाज़ा बख़्तियार काकी की मज़ार पर फूलों की चादर चढ़ाने हर साल आता है.
+[S3] दूसरे दिन परंपरागत ढंग से इसी मज़ार के समीप योगमाया महालक्ष्मी मंदिर में फूलों का छत्र चढ़ाया जाता है.
+[S4] इस मेले का समापन शनिवार को 'जहाज़ महल' में एक भव्य समारोह के साथ हुआ.
+[S5] इस मौक़े पर रात भर कव्वाली और नृत्य के बीच जश्न का माहौल रहा.
+[S6] पहले दिन ख़्वाजा जी के मज़ार पर चादर चढ़ाई गई, दूसरे दिन योगमाया मंदिर में फूलों का छत्र चढ़ाया गया, आख़िरी दिन कथक नृत्य और कव्वाली का आयोजन हुआ.
+[S7] पुरानी दिल्ली के निवासी मोहम्मद शम्सी कहते हैं कि ""समय के साथ इस मेले की रौनक कम हो गई है.
+[S8] बस रस्म ही रह गई है.
+[S9] मैं यहाँ हर साल आता हूँ पर अब पहले वाला आनंद नहीं मिलता है."" कहानी 'फूलवालों की सैर' की शुरूआत अकबर शाह द्वितीय (1806-1837) के शासन काल में हुई.
+[S10] बादशाह अपने छोटे पुत्र मिर्ज़ा जहाँगीर को अपना उत्तराधिकारी बनाना चाहते थे.
+[S11] ब्रिटिश रेजीडेंट सर सीटन ने इस बात को मंजूर नहीं किया.
+[S12] मिर्ज़ा जहाँगीर ने खुले दरबार में उनका अपमान किया.
+[S13] एक दिन जब शाहज़ादा लालकिले में नौबतखाने पर मौज मना रहे थे वहाँ से सीटन हाथी पर गुज़रा.
+[S14] मिर्ज़ा जहाँगीर ने उस पर गोली चलाई.
+[S15] रेजीडेंट तो बच गया, लेकिन उसका सेवक मारा गया.
+[S16] इसी जुर्म में शाहज़ादे को इलाहाबाद के लिए निर्वासित कर दिया गया.
+[S17] उनकी माँ ने उसी समय अपने बेटे के बरी होने पर ख़्वाजा बख्तियार काकी के मज़ार पर फूलों की चादर चढ़ाने की मन्नत मानी और फिर अपने बेटे की रिहाई पर फूलों की चादर चढ़ा कर अपनी मन्नत पूरी की.
+[S18] दिल्ली के हिंदुओं ने योगमाया मंदिर में भेंट चढ़ाकर अपनी भागीदारी निभाई.
+[S19] यह तीन दिनों का समारोह इतना शानदार रहा कि बादशाह ने इसे हर साल मनाने का ऐलान किया.
+[S20] 1942 में अँग्रेजों ने इसे बंद कर दिया लेकिन 1961 में अंजुमन सैरे-गुलफ़रोशाँ की कोशिश से यह दोबारा शुरू हुआ और तब से आज तक यह सिलसिला जारी है.",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_041010_phoolwalon_ki_sair,hi,test,F2,फूलवालों का काफिला लाल किले से 32 किलोमीटर की दूरी तय करके महरौली स्थित ख्वाज़ा बख़्तियार काकी की मज़ार पर आता है।,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_041010_phoolwalon_ki_sair,hi,test,F3,मेले का समापन शनिवार को 'जहाज़ महल' में एक भव्य समारोह के साथ हुआ।,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_041010_phoolwalon_ki_sair,hi,test,F4,फूलवालों की सैर की शुरूआत अकबर शाह द्वितीय (1806-1837) के शासन काल में हुई थी।,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_041010_phoolwalon_ki_sair,hi,test,F5,अँग्रेजों ने 1942 में इस समारोह को बंद कर दिया था लेकिन 1961 में इसे दोबारा शुरू किया गया।,S20,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S20,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+hi_041010_phoolwalon_ki_sair,hi,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,Adds the Hindu participation that complements the article’s Hindu–Muslim harmony theme.,medium,दिल्ली के हिंदुओं ने योगमाया मंदिर में भेंट चढ़ाकर इस समारोह में अपनी भागीदारी निभाई।,S18
+hi_041010_phoolwalon_ki_sair,hi,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-53802904,mr,test,F1,फाईल फोटोमधील एका महिलेनं जुफैरमधील दुकानात शिरून गणेशमूर्ती तोडल्याचं व्हीडिओत दिसत आहे.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] फाईल फोटो जुफैरमध्ये दुकानात शिरून एका महिलेनं गणेशमूर्ती तोडल्याचं व्हीडिओत दिसत आहे.
+[S2] बहारीन मुस्लिमांचा देश असल्याचंही ही महिला म्हणतेय.
+[S3] व्हीडिओ हाती आल्यानंतर मनामाच्या पोलिसांनी तातडीनं पावलं उचलत कायदेशीर कारवाई सुरू केली.
+[S4] फाईल फोटो बहारीनमधील पोलिसांनी ट्वीटद्वारे दिलेल्या माहितीनुसार, 54 वर्षीय महिलेविरोधात कारवाई केली असून, प्रकरण न्यायालयाकडे सोपवलं आहे.
+[S5] बहारीनमधील वरिष्ठ अधिकाऱ्यांनी या घटनेचा निषेध नोंदवला आहे.
+[S6] तसंच, राजघराण्याचे सल्लागार खालिद बिन अहमद अल खलिफा यांनी ट्वीट करून म्हटलं की, ""धार्मिक प्रतिकांची तोडफोड करणं हा बहारीनच्या संस्कृतीचा भाग नाही.
+[S7] हा गुन्हा असून, जे द्वेषाचं प्रतिनिधित्व करतील, त्यांचा आम्ही स्वीकार करणार नाही."" बहारीनमध्ये जवळपास 17 लाख लोक राहतात.
+[S8] यातील निम्म्याहून अधिक लोक बाहेरून आलेले आहेत.
+[S9] बहारीनमच्या गृहमंत्रालयानंही या घटनेबाबत ट्वीटद्वारे माहिती दिली आहे.
+[S10] दुकानात तोडफोड करणे आणि विशिष्ट अनुयायांना दुखावल्याचा आरोप अटक केलेल्या महिलेवर ठेवण्यात आला आहे.
+[S11] सोशल मीडियावरूनही या घटनेचा तीव्र शब्दात निषेध नोंदवण्यात आला आहे.
+[S12] बहारीनचे माजी परराष्ट्र मंत्री आणि राजघराण्याचे सल्लागार राहिलेल्या शेख खालिद अल खलिफा यांनी म्हटलं, अशा घटनेचं कुणीच समर्थन करू शकत नाही.
+[S13] हे वाचलंत का?
+[S14] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-53802904,mr,test,F2,"बहारीनमधील पोलिसांनी दिलेल्या माहितीनुसार, 54 वर्षीय महिलेविरोधात कारवाई करून प्रकरण न्यायालयाकडे सोपवलं आहे.",S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-53802904,mr,test,F3,राजघराण्याचे सल्लागार खालिद बिन अहमद अल खलिफा यांनी धार्मिक प्रतिकांची तोडफोड करणं हा बहारीनच्या संस्कृतीचा भाग नसल्याचे म्हटले आहे.,S6,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S6,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-53802904,mr,test,F4,अटक केलेल्या महिलेवर दुकानात तोडफोड करणे आणि विशिष्ट अनुयायांना दुखावल्याचा आरोप ठेवण्यात आला आहे.,S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-53802904,mr,test,F5,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-53802904,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-57342770,mr,test,F1,3 जून रोजी गोपीनाथ मुंडे यांच्या स्मृतीदिनानिमित्त पंकजा मुंडे यांनी फेसबुक लाइव्हच्या माध्यमातून कार्यकर्त्यांशी संवाद साधला.,"S1,S2,S3",True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] भाजपचे दिवंगत नेते गोपीनाथ मुंडे यांचा आज (3 जून) स्मृतीदिन आहे.
+[S2] त्यानिमित्ताने पंकजा मुंडे यांनी आज कार्यकर्त्यांशी संवाद साधला.
+[S3] कोरोनाच्या पार्श्वभूमीवर हा कार्यक्रम गोपीनाथ गडावर आयोजित न करता, पंकजा मुंडे यांनी फेसबुक लाइव्हच्या माध्यमातून कार्यकर्त्यांशी संवाद साधला.
+[S4] मराठा समाजाची मोठी निराशा झाली आहे.
+[S5] सरकार आरक्षण देण्यात कमी पडलं आहे, असा आरोपसुद्धा त्यांनी केला आहे.
+[S6] ""गेल्या वर्षभरात मराठा समाजाची घोर निराशा झाली आहे.
+[S7] मराठा समाजाचा प्रत्येक तरुण मला ट्विटरवर, फेसबुकवर मेसेज करत आहेत की, गोपीनाथ मुंडेंनी भगवानगडावरून आम्हाला आरक्षण देण्याचं आश्वासन दिलं होतं.
+[S8] आज ते असते तर मराठा तरूणाला आरक्षणासाठी असं दारोदार फिरायची वेळ आली नसती,"" असं पंकजा मुंडे यांनी म्हटलंय.
+[S9] ""आज बहुजन समाजाचा मोठा प्रश्न आहे.
+[S10] आरक्षणाच्या माध्यमातून सर्वांनी फक्त आपल्या पोळ्या भाजण्याचं काम केलं आहे.
+[S11] ही नवी पीढी आहे.
+[S12] यांना खोटं सांगू नका, खरं सांगा.
+[S13] मराठा समाजाला किती टक्के आरक्षण देता हे सांगा.
+[S14] तुम्ही सोळा टक्के होत नाही म्हणता, मग आम्हाला टक्के सांगा.
+[S15] आम्ही तयार आहोत,"" असं पंकजा मुंडे यांनी म्हटलंय.
+[S16] आरक्षणाचा प्रश्न आणि राज्यातली कोरोना स्थिती याबद्दल आपण मुख्यमंत्री उद्धव ठाकरे यांची भेट घेणार असल्याचंही पंकजा यांनी म्हटलं.
+[S17] हे वाचलंत का?
+[S18] (बीबीसी न्यूज मराठीचे सर्व अपडेट्स मिळवण्यासाठी आम्हाला YouTube, Facebook, Instagram आणि Twitter वर नक्की फॉलो करा.
+[S19] बीबीसी न्यूज मराठीच्या सगळ्या बातम्या तुम्ही Jio TV app वर पाहू शकता.
+[S20] 'सोपी गोष्ट' आणि '3 गोष्टी' हे मराठीतले बातम्यांचे पहिले पॉडकास्ट्स तुम्ही Gaana, Spotify, JioSaavn आणि Apple Podcasts इथे ऐकू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S1,S2,S3",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57342770,mr,test,F2,"मराठा समाजाची मोठी निराशा झाली असून सरकार आरक्षण देण्यात कमी पडले आहे, असा आरोप पंकजा मुंडे यांनी केला.","S4,S5",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S4,S5",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57342770,mr,test,F3,"गोपीनाथ मुंडे हयात असता तर मराठा तरुणाला आरक्षणासाठी दारोदार फिरायची वेळ आली नसती, असे पंकजा मुंडे यांनी म्हटले आहे.",S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57342770,mr,test,F4,आरक्षणाचा प्रश्न आणि राज्यातील कोरोना स्थिती याबद्दल मुख्यमंत्री उद्धव ठाकरे यांची भेट घेणार असल्याचे पंकजा मुंडे यांनी म्हटले आहे.,S16,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S16,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57342770,mr,test,F5,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,Adds Pankaja Munde’s stated next step.,medium,आरक्षणाचा प्रश्न आणि राज्यातील कोरोना परिस्थिती यावर मुख्यमंत्री उद्धव ठाकरे यांची भेट घेणार असल्याचं पंकजा मुंडे यांनी सांगितलं.,S16
+mr_india-57342770,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-42388648,mr,test,F1,राष्ट्रीय स्वयंसेवक संघाच्या संघटनात्मक बांधणीचा आढावा घेण्यासाठी भागवत पाच दिवसांच्या त्रिपुरा दौऱ्यावर आले आहेत.,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] महाराष्ट्र टाइम्सने प्रसिद्ध केलेल्या वृत्तानुसार, ते म्हणाले, ""भारत ही हिंदूंची भूमी आहे.
+[S2] जगभरातील विविध देशांत छळवादाचा सामना करावा लागलेले असंख्य हिंदू भारतात आले आणि येथे त्यांना आश्रय मिळाला.
+[S3] भारतातील मुस्लीम हे त्या अर्थाने हिंदूच आहेत.
+[S4] सत्य या मूल्यावर हिंदूंची श्रद्धा आहे.
+[S5] मात्र जगात मान आहे तो ताकदीला आणि ताकद ही संघटनेत असते."" ईशान्य भारतातील राष्ट्रीय स्वयंसेवक संघाच्या संघटनात्मक बांधणीचा आढावा घेण्यासाठी भागवत पाच दिवसांच्या त्रिपुरा दौऱ्यावर आले आहेत.
+[S6] 2.
+[S7] कट्टरतावाद्यांच्या कुटुंबीयांना पासपोर्टसाठी अडचणी नाहीत काश्मीरच्या कट्टरतावाद्यांच्या कुटुंबातल्या एखाद्या तरुणाला पासपोर्टची आवश्यकता असेल तर त्यांना पासपोर्ट देण्यात यावा, असे आर्देश केंद्र शासनाने जम्मू-काश्मीर सरकारला दिले आहेत.
+[S8] काश्मीरी तरुण कट्टरतावाद्यांवर गुन्हा दाखल असूनही त्यांच्या कुटुंबीयांना जर पासपोर्ट हवा असेल तर तो देताना अडचणी आणल्या जाऊ नयेत, असे केंद्र सरकारचं म्हणणं असल्याचे हिंदुस्तान टाइम्सने दिलेल्या वृत्तात आहे.
+[S9] 3.
+[S10] राहुल गांधींविरुद्धची नोटीस मागे निवडणूक आयोगानं काँग्रेसचे नवनिर्वाचित अध्यक्ष राहुल गांधी यांना बजावलेली कारणे-दाखवा नोटीस मागे घेतली आहे.
+[S11] गुजरात निवडणुकीचा प्रचार संपल्यानंतर गांधी यांनी एका वृत्त वाहिनीला दिलेल्या मुलाखतीमुळे निवडणूक आयोगानं त्यांना आचारसंहिताभंगाची नोटीस बजावली होती.
+[S12] निवडणूक आयोग अभिव्यक्ती स्वातंत्र्य कायद्याच्या 126व्या कलमाचा अभ्यास करणार असून, त्यासाठी एका समितीची स्थापना करण्यात आली आहे.
+[S13] कारण, याच कलमांतर्गत गांधी यांना नोटीस बजावण्यात आली होती.
+[S14] त्यानंतरच अशा प्रकरणांमध्ये कारवाईचा विचार केला जाणार असल्याचं वृत्त द हिंदू वृत्तपत्रानं प्रसिद्ध केलं आहे.
+[S15] 4.
+[S16] रेगारला पाहिजे होता हाफिज सईद लव्ह जिहादचा आरोप करत पश्चिम बंगालहून स्थलांतरीत झालेल्या अफराजुल नावाच्या मुस्लीम कामगाराची निर्घुण हत्या करणाऱ्या शंभुलाल रेगार यानं राजस्थान पोलिसांना एक कबुली दिली आहे.
+[S17] ""मी जमात उद दावाचा प्रमुख हाफीज सईदचे भारतविरोधी वक्तव्यांचे व्हीडिओ नेहमी बघायचो.
+[S18] त्यामुळेच मला हाफीजला ठार करायचं होतं,"" असं त्यानं सांगितल्याचं पोलिसांचं म्हणणं आहे.
+[S19] द इंडियन एक्सप्रेसने याबाबतचं वृत्त दिलं आहे.
+[S20] 5.
+[S21] 'पारले'ची बिस्किटं महागणार अत्यंत स्वस्तात उपलब्ध होणारी पारले कंपनीची बिस्किटं नव्या वर्षापासून महागणार आहेत.
+[S22] ग्लुकोज, मारी आणि मिल्क बिस्किटांची किंमत चार ते पाच टक्के वाढणार आहे.
+[S23] महाराष्ट्र टाइम्सनं दिलेल्या वृत्तानुसार, कंपनीचे उत्पादन कॅटॅगरी प्रमुख मयंक शहा यांनी सांगितलं की, ""किती किंमत वाढवली जाईल, याचा निर्णय घेण्यात आलेला नाही.
+[S24] परंतु कर वाढल्यामुळे नजीकच्या काळात भाववाढ करावी लागणार आहे.
+[S25] अशी भाववाढ करताना ती किलोमागे १०० रुपयांपेक्षाही कमी असणार आहे."" आणखी वाचा - (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42388648,mr,test,F2,"काश्मीरच्या कट्टरतावाद्यांच्या कुटुंबातल्या एखाद्या तरुणाला पासपोर्टची आवश्यकता असेल तर त्यांना पासपोर्ट देण्यात यावा, असे आदेश केंद्र शासनाने जम्मू-काश्मीर सरकारला दिले आहेत.",S7,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,S7,"The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+mr_india-42388648,mr,test,F3,निवडणूक आयोगानं काँग्रेसचे नवनिर्ваचित अध्यक्ष राहुल गांधी यांना बजावलेली कारणे-दाखवा नोटीस मागे घेतली आहे.,S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42388648,mr,test,F4,शंभुलाल रेगार यानं जमात उद दावाचा प्रमुख हाफीज सईदचे भारतविरोधी वक्तव्यांचे व्हीडिओ नेहमी बघायचो असे राजस्थान पोलिसांना सांगितले.,"S17,S18",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S17,S18",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42388648,mr,test,F5,"नव्या वर्षापासून पारले कंपनीच्या ग्लुकोज, मारी आणि मिल्क बिस्किटांची किंमत चार ते पाच टक्के वाढणार आहे.","S21,S22",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S21,S22",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42388648,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-42388648,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-55392202,mr,test,F1,जागतिक आरोग्य संघटनेने (WHO) युकेमध्ये सापडलेल्या कोरोना व्हायरसच्या नव्या स्ट्रेनबाबत युके सरकारसोबत सखोल चर्चा केली.,"S1,S2",True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] युकेमध्ये कोरोना व्हायरसची नवी स्ट्रेन (प्रजाती) सापडल्याच्या बातम्या गेल्या काही दिवसांपासून येत आहेत.
+[S2] या बातम्यांची दखल घेऊन जागतिक आरोग्य संघटनेने (WHO) युके सरकारसोबत याविषयी सखोल चर्चा केली.
+[S3] Twitter पोस्ट समाप्त, 1 कोरोनाच्या या नव्या प्रजातीच्या माहितीनंतर इंग्लंडवरुन येणारी सर्व विमाने रद्द करावीत आणि आलेल्या प्रवाशांना क्वारंटाइन करावे अशी मागणी महाराष्ट्राचे माजी मुख्यमंत्री पृथ्वीराज चव्हाण यांनी केली आहे.
+[S4] कोरोना व्हायरसच्या मूळ प्रजातीपेक्षा नव्या प्रजातीचा प्रसार जास्त वेगाने होत आहे.
+[S5] पण ही प्रजात जास्त जीवघेणी नाही.
+[S6] युकेसह नेदरलँड्स, डेन्मार्क आणि ऑस्ट्रेलियातही नवी प्रजात सापडल्याचं WHO ने बीबीसीला सांगितलं.
+[S7] सध्या कोरोना व्हायरसवरच्या लशी बाजारात येण्यास सुरुवात झाली आहे.
+[S8] अशा स्थितीत कोरोनाच्या या नव्या प्रजातीतील फरकामुळे त्याच्यावर लशीचा प्रभाव पडेल की नाही हा प्रश्न उपस्थित करण्यात येत होता.
+[S9] पण कोरोनाच्या नव्या प्रजातीवर लस कशा पद्धतीने परिणाम करते, हे अद्याप स्पष्ट नाही.
+[S10] कोरोना लसीकरणाला जानेवारीमध्ये होणार सुरुवात युकेमध्ये दक्षिण-पूर्व इंग्लंडसह लंडनमध्ये सध्या लॉकडाऊन घोषित करण्यात आलं आहे.
+[S11] हे लॉकडाऊन कठोर स्वरूपाचं आहे.
+[S12] वेगाने पसरत चाललेल्या कोरोना व्हायरसला आळा घालण्यासाठी हे लॉकडाऊन करण्यात आल्याचं सरकारने म्हटलं आहे.
+[S13] कोरोनाच्या नव्या प्रजातीमुळे युरोपात मात्र खळबळ उडाल्याचं चित्र आहे.
+[S14] रविवारी (20 डिसेंबर) नेदरलँड्सने युकेमधून येणाऱ्या प्रवासी विमानांवर बंदी घातली.
+[S15] ही बंदी 1 जानेवारीपर्यंत लागू असेल.
+[S16] युकेमध्ये नव्या प्रजातीचा व्हायरस निर्माण झाल्याचं समजताच नेदरलँड्सने हा निर्णय घेतला आहे.
+[S17] नव्या विषाणूचा धोका किती प्रमाणात आहे याचा अभ्यास करण्यात येईल, हा धोका कमी कसा करता येईल, याचे प्रयत्न करण्यात येतील, असं नेदरलँड़्स सरकारने म्हटलं.
+[S18] युकेमधून युरोपात दाखल होऊ शकणाऱ्या या व्हायरससंदर्भात युरोपियन महासंघातील सदस्य देशांसोबत चर्चा करणार असल्याचंही नेदरलँड्सने म्हटलं.
+[S19] या विषयाची अधिक माहिती घेण्यासाठी बीबीसीने WHO च्या साथरोगतज्ज्ञ मारीया व्हॅन केरखोव्ह यांच्याशी चर्चा केली.
+[S20] ""कोरोना साथ सुरू झाल्यापासूनच या विषाणूने आपल्या स्वरुपात बदल केल्याचं जगभरात आढळून आलं आहे,"" असं केरखोव्ह यांनी सांगितलं.
+[S21] हे वाचलंत का?
+[S22] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.रोज रात्री8 वाजता फेसबुकवर बीबीसी मराठी न्यूज पानावर बीबीसी मराठी पॉडकास्ट नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S1,S2",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-55392202,mr,test,F2,"इंग्लंडवरून येणारी सर्व विमाने रद्द करावीत आणि आलेल्या प्रवाशांना क्वारंटाइन करावे, अशी मागणी महाराष्ट्राचे माजी मुख्यमंत्री पृथ्वीराज चव्हाण यांनी केली आहे.",S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S3,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-55392202,mr,test,F3,"कोरोना व्हायरसच्या मूळ प्रजातीपेक्षा नव्या प्रजातीचा प्रसार जास्त वेगाने होत असला, तरी ही प्रजात जास्त जीवघेणी नाही.","S4,S5",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S4,S5",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-55392202,mr,test,F4,"युकेसह नेदरलँड्स, डेन्मार्क आणि ऑस्ट्रेलियातही कोरोनाची नवी प्रजात सापडल्याचं WHO ने बीबीसीला सांगितलं.",S6,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S6,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-55392202,mr,test,F5,"कोरोनाच्या नव्या प्रजातीवर लस कशा पद्धतीने परिणाम करते, हे अद्याप स्पष्ट नाही.",S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-55392202,mr,test,F6,नेदरलँड्सने रविवारी (20 डिसेंबर) युकेमधून येणाऱ्या प्रवासी विमानांवर 1 जानेवारीपर्यंत बंदी घातली.,"S14,S15",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S14,S15",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-55392202,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-55392202,mr,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-48053343,mr,test,F1,"श्रीलंकेतील रविवारी झालेल्या हल्ल्यात ३५० पेक्षा जास्त जणांचा मृत्यू, तर ५००हून अधिक जण जखमी झाले आहेत.",S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] फेसबुक, ट्वीटर आणि व्हॉट्सअपवर हे फोटो हजारो वेळा शेयर केले जात आहेत.
+[S2] श्रीलंकेतील रविवारी झालेल्या हल्ल्यात 350 पेक्षा जास्त जणांचा मृत्यू, तर 500हून अधिक जण जखमी झाले आहेत.
+[S3] असं असलं तरी, व्हायरल फोटे हे जुने आहेत आणि त्यांच्या हल्ल्याशी काहीएक संबंध नाही.
+[S4] व्हायरल फोटो श्रीलंकेतील ईस्टर बॉम्ब ब्लास्टमध्ये हे मृत्यू झाले आहेत, असा दावा या फोटोंच्या माध्यमातून करण्यात आला आहे.
+[S5] ""श्रीलंकेतील 8 साखळी बॉम्बस्फोटांमध्ये जीव गमावलेल्या व्यक्तींच्या कुटुंबीयांविषयी सांत्वना,"" असं कॅप्शन या फोटोंना देण्यात आलं आहे.
+[S6] हे फोटो श्रीलंकेतील आहेत पण त्यांचा नुकताच झालेल्या हल्ल्याशी संबंध नाही.
+[S7] गेट्टी इमेजेस वरून लक्षात येतं की, हे फोटो 16 जून 2006मध्ये श्रीलंकेत केबिटॉगॉल्लेवामध्ये झालेल्या बॉम्ब हल्ल्यातील आहेत.
+[S8] माध्यमांनुसार, केबिटॉगॉल्लेवाच्या हल्ल्यात 61 जणांचा मृत्यू झाला होता.
+[S9] 15 जून 2016ला श्रीलंकेत एका बसमध्ये बॉम्बस्फोट झाला होता, ज्यात 64 जणांनी जीव गमावला होता.
+[S10] यात 15 लहान मुलांचा समावेश होता.
+[S11] तरुण बळी दुसरा फोटो सोशल मीडियावर व्हायरल होत आहे, ज्याचं कॅप्शन आहे...""श्रीलंकेत ईस्टर संडे हल्ल्यातील सर्वांत तरुण बळी."" या फोटोत लहान मुलाच्या शेजारी एक माणूस रडताना दिसत आहे.
+[S12] 'Australian Coptic Heritage and Community Services'' असं म्हणत हा फोटो फेसबुकवर 3 हजार वेळा शेयर करण्यात आला आहे.
+[S13] '' Abbey Roads'' या नावाच्या ब्लॉग पोस्टवर एक फोटो 22 एप्रिल 2019ला 'Infant Martyr of Colombo या कॅप्शनसहित शेयर केला जात आहे.
+[S14] बीबीसीच्या पडताळणीत लक्षात आलं की, हा व्हायरल फोटोचा श्रीलंकेत रविवारी झालेल्या हल्ल्याशी संबंध नाही.
+[S15] गुगल रिव्हर्स इमेज सर्चनुसार, हेच फोटो सोशल मीडियावर काही दिवसांपूर्वी शेयर करण्यात आले होते.
+[S16] जवळपास वर्षभरापूर्वी 12 मे 2018ला.
+[S17] Patta Wadan फेसबुक युझरनं हा फोटो शेयर केला होता.
+[S18] त्यांच्या फोटोचं कॅप्शन होतं, ""हे दु:ख कसं काय सहन केलं जाऊ शकतं?
+[S19] जगातल्या कोणत्याच वडिलांच्या वाट्यासा हे दु:ख येऊ नये."" हेही वाचलंत का?
+[S20] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48053343,mr,test,F2,व्हायरल झालेले फोटो जुने आहेत आणि त्यांचा नुकत्याच झालेल्या हल्ल्याशी काहीएक संबंध नाही.,"S3,S6",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S3,S6",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48053343,mr,test,F3,"गेट्टी इमेजेस वरून लक्षात येतं की, हे फोटो १६ जून २००६ मध्ये श्रीलंकेत केबिटॉगॉल्लेवामध्ये झालेल्या बॉम्ब हल्ल्यातील आहेत.",S7,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,source_supported_check_evidence,S7,"The automatic exact-quote check failed, but a first-pass comparison of the cited source sentence(s) indicates that the claim is supported. Check the cited sentence IDs and attribution before approving.",medium,,
+mr_india-48053343,mr,test,F4,"माध्यमांनुसार, केबिटॉगॉल्लेवाच्या हल्ल्यात ६१ जणांचा मृत्यू झाला होता.",S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48053343,mr,test,F5,"बीबीसीच्या पडताळणीत लक्षात आलं की, व्हायरल फोटोचा श्रीलंकेत रविवारी झालेल्या हल्ल्याशी संबंध नाही.",S14,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S14,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48053343,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-48053343,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-54476424,mr,test,F1,हर्बर्ट फ्रॉइडेनबेर्गर यांनी 1974 साली एका शोधनिबंधात 'इमोशनल बर्नआऊट' ही संज्ञा वापरली.,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] तुम्हाला आता फारच घाबरल्यासारखं वाटत आहे का?
+[S2] सध्या तुमच्या समोर असलेल्या प्रश्नांमधून काहीच मार्ग दिसत नाही असं वाटतंय का?
+[S3] असं असेल तर कदाचित तुम्ही इमोशनल बर्नआऊटच्या दिशेने प्रवास करत आहात.
+[S4] पण घाबरण्याची काहीही गरज नाही.
+[S5] सगळं पुन्हा मार्गावर आणण्यासाठी ब्रॉडकास्टर आणि डॉक्टर राधा मोडगील यांनी काही उपाय सुचवले आहेत.
+[S6] इमोशनल बर्नआऊट म्हणजे काय?
+[S7] हे समजलं की पुढच्या वेळेस तशी स्थिती येण्यापूर्वीच आपल्याला त्यातून बाहेर पडण्याचे मार्ग माहिती असतील.
+[S8] डॉक्टर राधा मोडगील इमोशनल बर्नआऊट म्हणजे नक्की काय?
+[S9] हर्बर्ट फ्रॉइडेनबेर्गर यांनी 1974 साली एका शोधनिबंधात 'इमोशनल बर्नआऊट' ही टर्म वापरली.
+[S10] सतत स्वतःला सिद्ध करण्यासारख्या अनेक कसोट्यांचा ताण असलेल्या व्यावसायिक जीवनामुळे एखाद्याला पराकोटीचा शारीरिक व मानसिक थकवा येणं म्हणजे 'इमोशनल बर्नआऊट' अशी व्याख्या त्यांनी केली होती.
+[S11] आताच्या काळामध्ये भरपूर आणि दीर्घकाळ ताण आलेला असेल तर त्याला 'इमोशनल बर्नआऊट' म्हटलं जातं, असं डॉ.
+[S12] राधा सांगतात.
+[S13] त्या म्हणतात की, यामुळे जीवनातील आव्हानांशी जुळवून घेता येत नाही अशी भावना मनात तयार होते.
+[S14] हे ताण निर्माण करणारे घटक फक्त कामाच्या ठिकाणीच नाही तर आपल्याशी संबंधित प्रत्येक क्षेत्रातून येतात असं त्या सांगतात.
+[S15] Emotional burnout can feel like a drained battery - like you have nothing left to give 'इमोशनल बर्नआऊट'मध्ये कसं वाटत असतं?
+[S16] इमोशनल बर्नआऊट हे फोनमध्ये संपत आलेल्या बॅटरीप्रमाणे (लो बॅटरी) असतं असं डॉ.
+[S17] मोडगील सांगतात.
+[S18] संपूर्ण ऊर्जा संपल्यासारखं वाटतं.
+[S19] कदाचित तुम्ही ताणाशी नेहमी सामना करू शकत असाल पण आता मात्र ते कठीण वाटत असेल.
+[S20] डॉ.
+[S21] मोडगील म्हणतात, ""हे कदाचित तुमचा भावनांचा साठा संपल्याचं चिन्ह असू शकेल.
+[S22] कामाच्या ठिकाणच्या भावना आणि घरातल्या भावना यांना तुम्ही भावनांचा साठा म्हणू शकता.
+[S23] यातल्या एखाद्यामधल्या भावना कमी झाल्या आणि दुसऱ्यामधून योग्यप्रकारे भावनांचा पुरवठा होत असेल तर कदाचित तुम्ही ताणाला सामोरे जाऊ शकता.
+[S24] पण जर दोन्ही साठे संपले तर प्रश्न तयार होऊ शकतात."" या साठ्याकडे लक्ष असणं आवश्यक आहे.
+[S25] जसं तुमचं फोनच्या बॅटरीकडे लक्ष असतं तसं.
+[S26] रिचार्ज करण्याची गरज आहे का?
+[S27] असा प्रश्न तुम्ही स्वतःला विचारला पाहिजे.
+[S28] घरातील किंवा ऑफिसमधील गोष्टींचा आपल्यावर परिणाम होत असतो हे कशामुळे होतं?
+[S29] ""आयुष्यातल्या कोणत्याही मोठ्या घटनेमुळे किंवा बदलामुळे 'इमोशनल बर्नआऊट' होऊ शकतं,"" असं डॉ.
+[S30] राधा सांगतात.
+[S31] नातेसबंधांतील प्रश्न, आर्थिक विवंचना, परीक्षा, घर सोडण्यासारखे प्रसंग, नोकरी जाणे असे ताण निर्माण करणारे अनुभव यामुळे 'इमोशनल बर्नआऊट' होऊ शकतं.
+[S32] मित्रांना भेटणं, व्यायाम करणं अशा अनेक उपायांनी इमोशनल बर्नआऊट टाळता येतो.
+[S33] इमोशनल बर्नआऊट पासून रक्षण कसं करायचं?
+[S34] डॉ.
+[S35] राधा सांगतात- दररोज फोनच्या बॅटरीप्रमाणे भावनांची बॅटरीही रिचार्ज केली पाहिजे असं त्या सांगतात.
+[S36] हे वाचलंत का?
+[S37] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54476424,mr,test,F2,इमोशनल बर्नआऊट हे फोनमध्ये संपत आलेल्या बॅटरीप्रमाणे (लो बॅटरी) असतं असं डॉ. मोडगील सांगतात.,S16,False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate_with_evidence_id_fix,"S16,S17","S16 is a truncated sentence fragment; S17 completes the speaker attribution. The claim appears supported, but the human reviewer must confirm.",medium,,
+mr_india-54476424,mr,test,F3,"आयुष्यातल्या कोणत्याही मोठ्या घटनेमुळे किंवा बदलामुळे 'इमोशनल बर्नआऊट' होऊ शकतं, असं डॉ. राधा सांगतात.","S29,S30",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S29,S30",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54476424,mr,test,F4,"नातेसबंधांतील प्रश्न, आर्थिक विवंचना, परीक्षा, घर सोडण्यासारखे प्रसंग, नोकरी जाणे यामुळे 'इमोशनल बर्नआऊट' होऊ शकतं.",S31,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S31,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54476424,mr,test,F5,"मित्रांना भेटणं, व्यायाम करणं अशा अनेक उपायांनी इमोशनल बर्नआऊट टाळता येतो.",S32,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S32,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54476424,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-54476424,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-56634505,mr,test,F1,मुंबईचे माजी पोलीस आयुक्त परमबीर सिंह यांनी गृहमंत्री अनिल देशमुख यांच्यावर दरमहा 100 कोटी रुपयांची मागणी केल्याचा आरोप केला होता.,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] या प्रकरणाची सीबीआय चौकशी होत असल्याने पदावर राहणं नैतिकदृष्ट्या योग्य वाटत नसल्याचं अनिल देशमुख यांनी मुख्यमंत्री उद्धव ठाकरे यांनी लिहिलेल्या राजीनामा पत्रात म्हटलं आहे.
+[S2] Twitter पोस्ट समाप्त, 1 गृहमंत्री अनिल देशमुख यांनी दरमहा 100 कोटी रुपयांची मागणी केल्याचा आरोप मुंबईचे माजी पोलीस आयुक्त परमबीर सिंह यांनी केला होता.
+[S3] गृहमंत्र्यांनी नैतिकतेच्या दृष्टिनं राजीनामा दिला, हे योग्यच झालं.
+[S4] पण ही नैतिकता आधीच आठवायला हवी होती, असा टोला विरोधी पक्षनेते देवेंद्र फडणवीस यांनी लगावला आहे.
+[S5] ""हा राजीनामा घ्यायला उशीरच झाला.
+[S6] अनिल देशमुख यांच्यावर आरोप झाल्यानंतरच गृहमंत्रिपदाचा राजीनामा घ्यायला हवा होता.
+[S7] इतक्या भयावह घटना घडत असताना मुख्यमंत्री अजूनही गप्प का आहेत?
+[S8] मुख्यमंत्र्यांनी आतातरी त्यांचं मौन सोडावं,"" असंही फडणवीसांनी म्हटलं.
+[S9] दरम्यान, अनिल देशमुख यांच्या राजीनाम्याविषयी माहिती देताना अल्पसंख्याक मंत्री नवाब मलिक यांनी माध्यमांना सांगितलं, ""परमबीर सिंह यांच्या आरोपानंतर अनिल देशमुख शरद पवारांना भेटले.
+[S10] सीबीआय चौकशी करणार असेल तर मी राजीनामा देऊ इच्छितो असं अनिल देशमुखांनी पवारांना सांगितलं.
+[S11] त्याला पवारांनी होकार दिला.
+[S12] त्यामुळे आता देशमुख राजीनामा देण्यासाठी मुख्यमंत्री उद्धव ठाकरे यांच्या कार्यालयात गेले आहेत."" परमबीर सिंह यांच्या आरोपात कोणतंही तथ्य नाही, असंही मलिक यांनी म्हटलं.
+[S13] गृहमंत्री पदाची जबाबदारी सध्या मुख्यमंत्री उद्धव ठाकरेंकडेच राहील, असंही त्यांनी स्पष्ट केलं.
+[S14] पवारांच्या निर्णयाचं स्वागत - चंद्रकांत पाटील ""सीबीआय चौकशी सुरू असताना पदावर राहता येत नाही या संकेताचा विचार करून शरद पवारांनी संवेदनशीलतेने हा निर्णय घेतला असल्याबद्दल समाधान व्यक्त करतो,"" अशी प्रतिक्रिया भाजपचे प्रदेशाध्यक्ष चंद्रकांत पाटील यांनी अनिल देशमुखांच्या राजीनाम्यानंतर व्यक्त केली.
+[S15] सीबीआयच्या पंधरा दिवसांच्या चौकशीनंतर सगळं सत्य बाहेर पडेल, असंही चंद्रकांत पाटील यांनी म्हटलं.
+[S16] अनिल देशमुख आमचं वैयक्तिक टार्गेट नाही - प्रवीण दरेकर ""अनिल देशमुख आमचं वैयक्तिक टार्गेट असण्याचं कारण नव्हतं.
+[S17] आमचा आक्षेप सरकारवर होता.
+[S18] कारण ज्या खात्याकडे भ्रष्टाचार निर्मूलनाची जबाबदारी आहे, त्यांच्यावरच भ्रष्टाचाराचे आरोप होत असतील, तर सरकारनं विचार करणं गरजेचं होतं,"" अशी प्रतिक्रिया विधान परिषदेतील विरोधी पक्षनेते प्रवीण दरेकर यांनी व्यक्त केली.
+[S19] हा भ्रष्टाचार हजारो कोटींचा असल्याचा आरोपही दरेकर यांनी केला.
+[S20] आम्ही जेव्हा जेव्हा आरोप करतो, तेव्हा सरकार अस्थिर करण्याचा प्रयत्न करत असल्याची टीका आमच्यावर केली.
+[S21] पण प्रत्येकवेळी आम्ही केलेले आरोप सिद्ध झाले असल्याचंही प्रवीण दरेकर यांनी म्हटलं.
+[S22] प्रकरण काय?
+[S23] काही दिवसांपूर्वीच पोलीस अधिकारी सचिन वाझे प्रकरणी परमबीर सिंह यांची मुंबई पोलीस आयुक्त पदावरुन बदली करण्यात आली होती.
+[S24] त्यानंतर मुंबईचे माजी पोलीस आयुक्त परमबीर सिंह यांनी गृहमंत्री अनिल देशमुख यांच्यावर गंभीर आरोप केले.
+[S25] आज परमबीर सिंह यांच्या आरोपांची प्राथमिक सीबीआय चौकशी करण्याचे हायकोर्टाने आदेश दिले आहेत.
+[S26] या चौकशीचा अहवाल 15 दिवसांमध्ये सादर करावा असेही कोर्टाने सांगितले आहे.
+[S27] (ही बातमी सतत अपडेट होत आहे) हे वाचलंत का?
+[S28] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-56634505,mr,test,F2,अनिल देशमुख यांनी मुख्यमंत्री उद्धव ठाकरे यांना लिहिलेल्या राजीनामा पत्रात प्रकरणाची सीबीआय चौकशी होत असल्याने पदावर राहणं नैतिकदृष्ट्या योग्य वाटत नसल्याचं म्हटलं आहे.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-56634505,mr,test,F3,"परमबीर सिंह यांच्या आरोपांनंतर अनिल देशमुख यांनी शरद पवारांची भेट घेऊन सीबीआय चौकशी करणार असेल तर राजीनामा देऊ इच्छितो असं सांगितलं होतं, ज्याला पवारांनी होकार दिला.","S9,S10,S11",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S9,S10,S11",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-56634505,mr,test,F4,अनिल देशमुखांच्या राजीनाम्यानंतर गृहमंत्री पदाची जबाबदारी सध्या मुख्यमंत्री उद्धव ठाकरेंकडेच राहील असं नवाब मलिक यांनी स्पष्ट केलं.,S13,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S13,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-56634505,mr,test,F5,हायकोर्टाने परमबीर सिंह यांच्या आरोपांची प्राथमिक सीबीआय चौकशी करण्याचे आदेश दिले असून चौकशीचा अहवाल १५ दिवसांमध्ये सादर करावा असं सांगितले आहे.,"S25,S26",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S25,S26",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-56634505,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-56634505,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-53500547,mr,test,F1,दिल्लीत आतापर्यंत 1 लाख 23 हजार 747 लोकांना कोरोनाची लागण झाली आहे.,S3,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] या सर्व लोकांमध्ये कोव्हिड-19 च्या अँटीबॉडीज तयार झालेल्या आहेत.
+[S2] दिल्लीमध्ये या अहवालात निदान झालेल्या रुग्ण संख्येपेक्षाही जास्त प्रमाणात रुग्ण संख्या असू शकते असा अंदाज व्यक्त केला जात आहे.
+[S3] दिल्लीत आतापर्यंत 1 लाख 23 हजार 747 लोकांना कोरोनाची लागण झाली आहे.
+[S4] हा आकडा दिल्लीच्या 1 कोटी 98 लाख लोकसंख्येच्या तुलनेत 1 टक्क्यापेक्षा कमी आहे.
+[S5] टक्केवारीनुसार पाहायला गेलं तर 23.48 टक्क्यांनुसार दिल्लीतल्या कोरोनाबाधितांची संख्या 40 लाख 65 हजारांपर्यंत असायला हवी.
+[S6] कोरोनाची लागण झालेल्यांमध्ये लक्षणं नसलेल्यांची संख्या मोठी असल्यामुळे रुग्णसंख्येबाबत ही तफावत दिसत असल्याचं सरकारनं आपल्या प्रसिद्धी पत्रकात म्हटलं आहे.
+[S7] दिल्लीतल्या अनेक भागांमधील दाटवस्ती पाहता 23.48 टक्क्यांचं प्रमाणही कमी असल्याचं सरकारचं म्हणणं आहे.
+[S8] याचाच अर्थ कोरोनाबाधितांची संख्या अजून वाढू शकते.
+[S9] त्यामुळे अजूनही खबरदारीच्या उपायांची कठोरपणे अंमलबजावणी व्हायला हवी असंही या अहवालात नमूद करण्यात आलंय.
+[S10] तज्ज्ञांच्या मते भारतात अशा प्रकारचं सर्वेक्षण पहिल्यांदाच करण्यात आलं असून यामुळे कोरोनाचा फैलाव किती झालाय हे समजून घेण्यास प्रशासनाला मदत होणार आहे.
+[S11] या सर्वेक्षणामुळे चाचण्यांसंबंधीच्या सुविधा उभारण्यास दिशा मिळणार असून विभागनिहाय कंटेन्मेंटबाबत धोरण ठरवण्यातही मोठी मदत होणार आहे.
+[S12] दिल्ली हे देशातलं सर्वाधिक कोरोनाचा फैलाव झालेलं शहर ठरलं असून जूनच्या पहिल्या आठवड्यात रुग्णालयांमध्ये खाटांचा मोठा तुटवडा निर्माण झाला होता.
+[S13] मात्र त्यानंतर रुग्णालयांच्या सुविधांमध्ये वाढ झाली असून बाधितांचा दैनंदिन आकडाही खाली आलाय.
+[S14] गेल्या दोन आठवड्यांपासून दिल्लीत दररोज 1 हजार 200 ते एक हजार 600 कोरोनाबाधित आढळून येत आहेत.
+[S15] जून महिन्यातल्या अखेरच्या आठवड्याच्या तुलनेत हा आकडा निम्म्यावर आलाय.
+[S16] सोमवारी (20 जुलै) ही संख्या हजाराच्या खाली म्हणजे 954 वर आली.
+[S17] वाढत्या चाचण्या, संपर्कातल्या लोकाचा शोध, कंटेन्मेंट आणि विलगीकरणाच्या धोरणामुळे रुग्णसंख्येत कमालीची घट झाल्याची शक्यता आहे.
+[S18] दिल्लीतला मृत्यूदरही कमी झाल्याचं निदर्शनास आलंय.
+[S19] हे वाचलंत का?
+[S20] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S3,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-53500547,mr,test,F2,हा आकडा दिल्लीच्या 1 कोटी 98 लाख लोकसंख्येच्या तुलनेत 1 टक्क्यापेक्षा कमी आहे.,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-53500547,mr,test,F3,टक्केवारीनुसार पाहायला गेलं तर 23.48 टक्क्यांनुसार दिल्लीतल्या कोरोनाबाधितांची संख्या 40 लाख 65 हजारांपर्यंत असायला हवी.,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-53500547,mr,test,F4,सोमवारी (20 जुलै) ही संख्या हजाराच्या खाली म्हणजे 954 वर आली.,S16,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S16,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-53500547,mr,test,F5,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-53500547,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-42899147,mr,test,F1,डॅनी लॉसन यांनी युनायटेड किंगडममध्ये सूपर ब्लड मूनचे छायाचित्र घेतले.,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] 1.
+[S2] ब्रिटन डॅनी लॉसन यांनी युनायटेड किंगडममध्ये सूपर ब्लड मूनचं घेतलेलं छायाचित्र.
+[S3] दिडशे वर्षांनी हा योग जगभरातील नागरिकांना अनुभवता आला.
+[S4] युनायटेड किंगडम 2.
+[S5] माद्रिद, स्पेन माद्रिद शहराच्या स्कायलाईनच्या पार्श्वभूमीवर मेहदी अमर यांनी टिपलेला हा ब्लड मून.
+[S6] माद्रीद 3.
+[S7] स्वॅलबर्ड, नॉर्वे नॉर्वेतील स्वॅलबर्ड भागातही सूपर ब्लू ब्लड मून पहायला मिळाला.
+[S8] नॉर्वे 4.
+[S9] न्यूयॉर्क, अमेरिका वेस्ट हँपशायरमध्येही हा दुर्मीळ योग पहायला मिळाला.
+[S10] जसं की न्यूयॉर्कमधील प्रसिद्ध स्टॅच्यू ऑफ लिबर्टी इथं टिपलेलं हे छायाचित्र.
+[S11] न्यूयॉर्क 5.
+[S12] म्यानमार एकाच महिन्यात दोन वेळा पौर्णिमा येत असेल तर ब्लू मूनचा योग जुळून येतो.
+[S13] म्यानमारमधील हे नयनरम्य दृश्य.
+[S14] म्यानमार 6.
+[S15] सॅन फ्रान्सिस्को, अमेरिका अमेरिकेच्या पश्चिम किनाऱ्यावरील सॅन फ्रान्सिस्कोच्या स्कायलाइनशी स्पर्धा करणारा हा चंद्र.
+[S16] सॅन फ्रान्सिस्को 7.
+[S17] कॅलिफोर्निया, अमेरिका सूर्य अस्ताला जात असताना पश्चिम क्षितिजावर सुपर मूनचं आगमन झालं.
+[S18] संधिप्रकाशाचा हा खेळ अनुभवता आला कॅलिफोर्नियाच्या अवकाशात.
+[S19] कॅलिफोर्निया 8.
+[S20] लंडन, ब्रिटन सेंट पॉल कॅथेड्रलच्या मागील बाजूनं क्षितिजावर आलेला हा सुपर मून.
+[S21] लंडनमधील हे छायाचित्र.
+[S22] लंडन 9.
+[S23] बँकॉक, थायलंड सुपरमून आणि ब्लड मूनच्या वेळीच चंद्र ग्रहणही होते.
+[S24] आणि बँकॉकच्या प्रसिद्ध मंदिर आणि ब्लड मून.
+[S25] बँकॉक 10.
+[S26] सिंगापूर जगभरात विविध ठिकाणी ही खगोलीय घटना अनुभवता आली.
+[S27] सिंगापूरमध्ये अब्दुर रहमान यासीन यांनी काढलेलं हे छायाचित्र.
+[S28] सिंगापूर 11.
+[S29] नवी मुंबई, भारत नवी मुंबईच्या कोपरखैरणे या भागातून हे चंद्रग्रहण असं दिसलं.
+[S30] सर्व सामान्यांनाही अगदी सहज हे ग्रहण पाहाता येत असल्याने मुंबईसह महाराष्ट्रातील नागरिकांमध्ये उत्साह होता.
+[S31] मुंबई 12.
+[S32] जकार्ता, इंडोनेशिया इंडोनेशियाची राजधानी जकार्तामध्ये घेतलेला चंद्राचा क्लोज-अप.
+[S33] जकार्ता तुम्ही हे वाचलं का?
+[S34] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-42899147,mr,test,F2,माद्रिद शहरातील स्कायलाईनच्या पार्श्वभूमीवर मेहदी अमर यांनी ब्लड मून टिपला.,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-42899147,mr,test,F3,नॉर्वेतील स्वॅलबर्ड भागात सूपर ब्लू ब्लड मून पहायला मिळाला.,S7,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S7,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-42899147,mr,test,F4,एकाच महिन्यात दोन वेळा पौर्णिमा येत असेल तर ब्लू मूनचा योग जुळून येतो.,S12,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S12,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-42899147,mr,test,F5,सुपरमून आणि ब्लड मूनच्या वेळीच चंद्रग्रहणही होते.,S23,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S23,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-42899147,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-42899147,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-48826801,mr,test,F1,शकीबने 74 चेंडूत 66 धावांची खेळी केली.,"S1,S2",True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] जसप्रीत बुमराह बांगलादेशचा आधारस्तंभ शकीबला हार्दिक पंड्याला बाद केलं.
+[S2] त्याने 74 चेंडूत 66 धावांची खेळी केली.
+[S3] शकीब बाद झाल्यानंतर मोहम्मद सैफुद्दीन आणि सब्बीर रहमान यांनी वेगवान खेळ करत बांगलादेशच्या आशा पल्लवित केल्या मात्र बुमराहने त्यांचं स्वप्न धुळीस मिळवलं.
+[S4] तमीमने 22 तर सौम्याने 33 धावांची खेळी केली.
+[S5] शमीने तमीमला त्रिफळाचीत केलं तर हार्दिकने पहिल्याच चेंडूवर सौम्याला माघारी धाडलं.
+[S6] युझवेंद्र चहलने मुशफकीर रहीमला आऊट केलं.
+[S7] त्याने 24 धावांची खेळी केली.
+[S8] हार्दिक पंड्याने लिट्टन दासला बाद केलं.
+[S9] दिनेश कार्तिकने त्याचा झेल टिपला.
+[S10] हिटमॅन रोहित शर्माने शकीब अल हसनच्या गोलंदाजीवर एकेरी धाव घेत यंदाच्या वर्ल्ड कपमधल्या चौथ्या शतकी खेळीची नोंद केली.
+[S11] या शतकी खेळीसह रोहित यंदाच्या वर्ल्ड कपमधला सर्वाधिक धावा करणारा फलंदाज ठरला.
+[S12] मात्र रोहितच्या शतकानंतरही टीम इंडियाला 314 धावांचीच मजल मारता आली.
+[S13] बांगलादेशतर्फे मुस्ताफिझूर रहमानने 5 विकेट्स घेतल्या.
+[S14] रोहितने दक्षिण आफ्रिका, पाकिस्तान, इंग्लंड आणि आता बांगलादेशविरुद्ध शतकी खेळी साकारली आहे.
+[S15] एकाच वर्ल्डकपमध्ये 4 शतकी खेळी साकारणारा रोहित हा श्रीलंकेच्या कुमार संगकारा नंतरचा केवळ दुसरा खेळाडू आहे.
+[S16] रोहितच्या नावावर वनडेत तीन द्विशतकं आहे.
+[S17] रोहित शर्माने वर्ल्ड कपमधली चौथी शतकी खेळी केली.
+[S18] रोहितच्या करिअरमधलं हे 26वं शतक आहे.
+[S19] मात्र शतकानंतर लगेचच रोहित बाद झाला.
+[S20] रोहित बाद झाल्यानंतर लोकेश राहुल 77 धावांवर बाद झाला.
+[S21] त्याने 6 चौकार आणि एका षटकारासह ही खेळी सजवली.
+[S22] मुस्ताफिझूर रहमानने एका ओव्हरमध्ये विराट कोहली आणि हार्दिक पंड्या या धोकादायक फलंदाजांना बाद केलं.
+[S23] कोहलीने 26 धावा केल्या.
+[S24] हार्दिकला भोपळाही फोडता आला नाही.
+[S25] मुस्ताफिझूरने ही विकेट मेडन टाकत भारतावरचं दडपण वाढवलं.
+[S26] शकीबने ऋषभ पंतला बाद केलं.
+[S27] त्याने 48 धावा केल्या.
+[S28] त्याने 6 चौकार आणि एक षटकार लगावला.
+[S29] धोनीने 33 चेंडूत 35 धावांची खेळी केली.
+[S30] मुस्ताफिझूरने 59 धावांत 5 विकेट्स घेतल्या.
+[S31] भारताने टॉस जिंकून पहिल्यांदा बॅटिंग करण्याचा निर्णय घेतला होता.
+[S32] टीम इंडियाने या सामन्यासाठी भुवनेश्वर कुमार आणि दिनेश कार्तिक यांना संधी दिली.
+[S33] रोहित शर्माला नऊवर जीवदान मिळालं.
+[S34] या जीवदानाचा पुरेपूर फायदा उठवत रोहितने वर्ल्ड कपमधील आणखी एका अर्धशतकाची नोंद केली.
+[S35] वर्ल्ड कप स्पर्धेत भारत आणि बांगलादेश यांच्यात तीन मॅचेस झाल्या होत्या.
+[S36] टीम इंडियाचं पारडं 2-1 असं जड होतं.
+[S37] 2007 मध्ये प्राथमिक फेरीत बांगलादेशने भारताला हरवण्याची किमया केली होती.
+[S38] मात्र त्यानंतर 2011 आणि 2015 मध्ये झालेल्या मॅचेसमध्ये भारतीय संघाने विजय मिळवला होता.
+[S39] हे वाचलंत का?
+[S40] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S1,S2",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-48826801,mr,test,F2,रोहित शर्माने यंदाच्या वर्ल्ड कपमधल्या चौथ्या शतकी खेळीची नोंद केली.,S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-48826801,mr,test,F3,रोहितच्या शतकानंतरही टीम इंडियाला 314 धावांचीच मजल मारता आली.,S12,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S12,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-48826801,mr,test,F4,बांगलादेशतर्फे मुस्ताफिझूर रहमानने 5 विकेट्स घेतल्या.,S13,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S13,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-48826801,mr,test,F5,भारताने टॉस जिंकून पहिल्यांदा बॅटिंग करण्याचा निर्णय घेतला होता.,S31,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S31,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-48826801,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,Adds the tournament-level significance of Rohit’s century.,medium,या शतकी खेळीनंतर रोहित शर्मा त्या वर्ल्ड कपमधला सर्वाधिक धावा करणारा फलंदाज ठरला.,S11
+mr_international-48826801,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-54955982,mr,test,F1,नासा आणि स्पेसएक्सने चार अंतराळवीरांना इंटरनॅशनल स्पेस स्टेशनला रवाना केलं आहे.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] स्पेसएक्स नासा आणि स्पेसएक्सने चार अंतराळवीरांना इंटरनॅशनल स्पेस स्टेशनला रवाना केलं आहे.
+[S2] स्पेसएक्स रॉकेटने त्यांना पाठवण्यात आलं.
+[S3] नासाने याचा पूर्ण व्हीडिओ त्यांच्या ट्वीटर हँडलवर शेअर केला आहे.
+[S4] अंतराळवीर अमेरिकेचे राष्ट्राध्यक्ष डोनाल्ड ट्रंप आणि नियोजित राष्ट्राध्यक्ष जो बायडन यांनी मोहिमेसाठी नासा आणि स्पेसएक्सचं अभिनंदन केलं आहे.
+[S5] स्पेसएक्स कंपनीचं हे माणसांना घेऊन अवकाशात जाणारं दुसरं उड्डाण आहे.
+[S6] भविष्यात अशा मोहिमा सातत्याने आयोजित केल्या जातील असं नासाने म्हटलं आहे.
+[S7] रविवारी रात्री केनेडी स्पेस सेंटरमधून फाल्कन रॉकेट चार अंतराळवीरांना घेऊन रवाना झालं.
+[S8] यामध्ये शॅनन वॉकर, मायकल हॉपकिन्स आणि व्हिक्टर ग्लोवर हे अमेरिकेचे आहेत तर सोइची नोगुची जपानचे आहेत.
+[S9] यंदाच्या वर्षांत निर्माण झालेल्या अडीअडचणींना पार करत ही मोहीम होत असल्याने कॅप्सूलचं नाव resilience ठेवण्यात आलं आहे.
+[S10] लाँचवेळी अंतराळवीरांचे कुटुंबीय केनेडी स्पेस सेंटरमध्ये उपस्थित होते.
+[S11] कोरोना संदर्भात नियमांमुळे एलॉन मस्क उड्डाणाच्या वेळी उपस्थित नव्हते.
+[S12] उड्डाणापूर्वी सर्व अंतराळवीरांची आरोग्य तपासणी करण्यात आली.
+[S13] अंतराळयानाचंही सर्वांगीण परीक्षण करण्यात आल्याचं नासाने सांगितलं.
+[S14] हेही वाचलंत का?
+[S15] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-54955982,mr,test,F2,अमेरिकेचे राष्ट्राध्यक्ष डोनाल्ड ट्रंप आणि नियोजित राष्ट्राध्यक्ष जो बायडन यांनी मोहिमेसाठी नासा आणि स्पेसएक्सचं अभिनंदन केलं आहे.,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-54955982,mr,test,F3,स्पेसएक्स कंपनीचं हे माणसांना घेऊन अवकाशात जाणारं दुसरं उड्डाण आहे.,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-54955982,mr,test,F4,रविवारी रात्री केनेडी स्पेस सेंटरमधून फाल्कन रॉकेट चार अंतराळवीरांना घेऊन रवाना झालं.,S7,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S7,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-54955982,mr,test,F5,"शॅनन वॉकर, मायकल हॉपकिन्स आणि व्हिक्टर ग्लोवर हे अमेरिकेचे आहेत तर सोइची नोगुची जपानचे आहेत.",S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-54955982,mr,test,F6,कोरोना संदर्भातील नियमांमुळे एलॉन मस्क उड्डाणाच्या वेळी उपस्थित नव्हते.,S11,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S11,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-54955982,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-54955982,mr,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-54097467,mr,test,F1,या मोहिमेला अनेक विरोधी पक्षांचा पाठिंबा मिळाला.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] या मोहिमेला अनेक विरोधी पक्षांचा पाठिंबा मिळाला.
+[S2] यानुसार आपापल्या घरी वीजपुरवठा बंद करण्याचं आवाहन करण्यात आलं होतं.
+[S3] सोशल मीडियावर, ट्वीटरवर 9 वाजता 9 मिनिटं ट्रेंड होऊ लागलं.
+[S4] देशातल्या असंख्य तरुणांनी तसंच अनेक विरोधी पक्षाच्या नेत्यांनी यासंदर्भात ट्वीट करायला सुरुवात केली.
+[S5] यामुळे हा हॅशटॅग ट्रेंड होऊ लागला.
+[S6] कंगना राणावत प्रकरण बाजूला पडून सोशल मीडियावर हा विषय चर्चेत आला.
+[S7] लोकांनी हातात मेणबत्ती घेतल्याचे फोटो शेअर केले.
+[S8] बुधवारी रात्री 11 वाजेपर्यंत या हॅशटॅगसह दहा लाखाहून अधिक ट्वीट करण्यात आले होते.
+[S9] उत्तरप्रदेशचे माजी मुख्यमंत्री आणि समाजवादी पक्षाचे नेते अखिलेश यादव यांनी मेणबत्ती पेटवून तरुणांना पाठिंबा दिला.
+[S10] बिहारमध्ये आरजेडीचे लालूप्रसाद यादव, तेजप्रताप यादव आणि राबडीदेवी यांनीही या मोहिमेत सहभाग नोंदवला.
+[S11] बिहार बेरोजगारीचं केंद्रबिंदू झाला आहे अशी टीका तेजस्वी यांनी केली.
+[S12] सोशल मीडियावर लोक फोटो आणि पोस्टच्या बरोबरीने हा हॅशटॅग वापरताना दिसले.
+[S13] हे वाचलंत का?
+[S14] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54097467,mr,test,F2,बुधवारी रात्री 11 वाजेपर्यंत या हॅशटॅगसह दहा लाखाहून अधिक ट्वीट करण्यात आले होते.,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54097467,mr,test,F3,उत्तरप्रदेशचे माजी मुख्यमंत्री आणि समाजवादी पक्षाचे नेते अखिलेश यादव यांनी मेणबत्ती पेटवून तरुणांना पाठिंबा दिला.,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54097467,mr,test,F4,"बिहारमध्ये आरजेडीचे लालूप्रसाद यादव, तेजप्रताप यादव आणि राबडीदेवी यांनीही या मोहिमेत सहभाग नोंदवला.",S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54097467,mr,test,F5,बिहार बेरोजगारीचं केंद्रबिंदू झाला आहे अशी टीका तेजस्वी यांनी केली.,S11,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S11,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54097467,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,The defining action behind the campaign is not represented in the current facts.,medium,या मोहिमेनुसार लोकांना रात्री 9 वाजता 9 मिनिटांसाठी घरातील वीज बंद करण्याचं आवाहन करण्यात आलं होतं.,"S2,S3"
+mr_india-54097467,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-52382564,mr,test,F1,जितेंद्र आव्हाड यांना मंगळवारी (२१ एप्रिल) रात्री उशिरा अचानक खूप ताप आल्याने आणि श्वास घ्यायला त्रास होऊ लागल्याने हॉस्पिटलमध्ये दाखल करण्यात आले.,"S4,S5",True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] शिवसेनेचे सचिव मिलिंद नार्वेकर यांना जितेंद्र आव्हाड यांच्या प्रकृतीबाबत बीबीसी मराठीने विचारले असता, ते म्हणाले ""जितेंद्र आव्हाड हे मंगळवारी रात्री हॉस्पिटलमध्ये दाखल झाले.
+[S2] आता त्यांच्या प्रकृतीत पूर्वीपेक्षा सुधारणा झाली आहे.
+[S3] आम्ही डॉक्टरांच्या सतत संपर्कात आहोत.
+[S4] जितेंद्र आव्हाड हे लवकरच बरे होऊन घरी येतील हा विश्वास आम्हाला आहे."" आव्हाड यांना मंगळवारी (21 एप्रिल) रात्री उशिरा हॉस्पिटलमध्ये दाखल करण्यात आलं आहे.
+[S5] मंगळवारी रात्री जितेंद्र आव्हाड यांना अचानक खूप ताप आला आणि त्याचबरोबर श्वास घ्यायलादेखील त्रास होत होता.
+[S6] त्यानंतर त्यांना ठाण्याच्या ज्युपिटर हॉस्पिटलमध्ये नेण्यात आलं.
+[S7] पण ज्यूपिटर हॉस्पिटलने मुलुंडच्या फोर्टिस हॉस्पिटलमध्ये नेण्याचा सल्ला दिल्याचं समजतं.
+[S8] आव्हाड हे सध्या मुलुंडच्या फोर्टिस हॉस्पिटलमध्ये उपचार घेत आहेत.
+[S9] त्यांना कोव्हिड-19 ची लागण झाल्याची शक्यता वर्तवली जात आहे.
+[S10] दरम्यान, भाजप नेते चंद्रकांत पाटील यांनी जितेंद्र आव्हाडांच्या प्रकृतीबद्दल प्रतिक्रिया देणारं ट्वीट केलं आहे.
+[S11] 'जितेंद्र आव्हाड यांच्या तब्येतीला आराम मिळावा, अशी ईश्वरचरणी प्रार्थना,' असं ट्वीट चंद्रकांत पाटील यांनी केलं आहे.
+[S12] कोरोनाचा प्रादुर्भाव वाढल्यानंतरही जितेंद्र आव्हाड त्यांच्या मुंब्र-कळवा या मतदारसंघात फिरत होते.
+[S13] त्यांच्या आसपासच्या लोकांना कोव्हिड-19 ची लागण झाल्यामुळे खबरदारीचा उपाय म्हणून त्यांनी १३ एप्रिलला घरी स्वत:ला १४ दिवसांसाठी क्वारंटाईन करून घेतलं होतं.
+[S14] त्यावेळी कोरोनाची चाचणी केली आहे आणि ती निगेटिव्ह आल्याचं त्यांनी माध्यमांना सांगितलं होतं.
+[S15] पण या क्वारंटाईन काळात आठव्या दिवशीच त्यांना ताप आणि श्वासाचा त्रास जाणवू लागल्याने हॉस्पिटलमध्ये दाखल करण्यात आलं आहे.
+[S16] काही दिवसांपूर्वी जितेंद्र आव्हाड यांच्याकडे काम करणाऱ्या कर्मचाऱ्यांपैकी काही जणांना तसंच आव्हाड यांच्यासोबत असलेल्या राष्ट्रवादी काँग्रेसच्या एका नेत्याला कोव्हिड-19 झाल्याचं समोर आलं होतं.
+[S17] गेल्या अनेक दिवसांपासून चर्चेत जितेंद्र आव्हाड यांची मुलगी 16 मार्चला स्पेनहून भारतात आली.
+[S18] तिला कोव्हिडची लागण झाल्याचं आणि त्यामुळे जितेंद्र आव्हाड यांनाही कोरोनाची लागण झाल्याचं वृत्त एका इंग्रजी वृत्तवाहिनीने 15 एप्रिलला दिलं होतं.
+[S19] पण हे वृत्त खोटं असल्याचा दावा आव्हाड यांच्याकडून करण्यात आला होता.
+[S20] यावेळी राज्याचे गृहमंत्री अनिल देशमुख यांनी या वृत्तवाहिनीवर कारवाई करणार असल्याचंही म्हटलं होतं.
+[S21] ""मी पूर्णपणे बरा असून सुरक्षितही आहे.
+[S22] माझी कोरोनाची चाचणी निगेटिव्ह आली आहे,"" असं ट्वीट जितेंद्र आव्हाड यांनी 15 एप्रिलला केलं होतं.
+[S23] त्यांनी कोरोना चाचणी रिपोर्टही ट्वीट केला होता आणि काही चॅनेल्स त्यांना कोरोनाची लागण झाल्याचं दाखवत असल्याचा आरोप त्यांनी केला होता.
+[S24] त्यामुळे आव्हाड यांनी प्रसारमाध्यमांवर टीकेची झोड उठवली होती.
+[S25] होम क्वारंटाईन असताना १७ एप्रिलला जितेंद्र आव्हाड यांनी भाडेकरूंसाठी एक महत्त्वाचा निर्णय घेतला.
+[S26] ""भाड्याच्या घरात राहणार्‍या लोकांचं प्रमाण जास्त असून काहींना या कोरोनाच्या परिस्थितीत नियमित भाडे देणे शक्य नाही.
+[S27] यावेळी घरमालकांनी भाडे वसूली किमान ३ महिने पुढे ढकलावी आणि त्यांना घर सोडण्यास सांगू नये,"" असं आव्हाड यांनी म्हटलं होतं.
+[S28] दरम्यान जितेंद्र आव्हाड सोलापूरचे पालकमंत्री म्हणून कार्यरत होते.
+[S29] त्यांच्या जागी आता दत्ता भरणेंना पालकमंत्री करण्यात आलं आहे.
+[S30] हे वाचलंत का?
+[S31] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S4,S5",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-52382564,mr,test,F2,जितेंद्र आव्हाड हे सध्या मुलुंडच्या फोर्टिस हॉस्पिटलमध्ये उपचार घेत आहेत.,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-52382564,mr,test,F3,जितेंद्र आव्हाड यांना कोव्हिड-१९ ची लागण झाल्याची शक्यता वर्तवली जात आहे.,S9,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S9,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-52382564,mr,test,F4,खबरदारीचा उपाय म्हणून जितेंद्र आव्हाड यांनी १३ एप्रिलला १४ दिवसांसाठी स्वतःला घरी क्वारंटाईन करून घेतले होते.,S13,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S13,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-52382564,mr,test,F5,जितेंद्र आव्हाड यांनी १५ एप्रिलला ट्वीट करून आपली कोरोनाची चाचणी निगेटिव्ह आल्याचे सांगितले होते आणि मी पूर्णपणे बरा असून सुरक्षित आहे असे म्हटले होते.,"S21,S22",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S21,S22",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-52382564,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-52382564,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-42047923,mr,test,F1,सत्ताधारी भारतीय जनता पक्षाच्या एका नेत्याने अभिनेत्री दीपिका पदुकोण आणि दिग्दर्शक संजय लीला भंसाळी यांचा शिरच्छेद करणाऱ्याला 10 कोटींचं बक्षीस जाहीर केलं आहे.,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] सोलापूर-बार्शी या मार्गावरून गाडीने जात असताना ते लघुशंकेसाठी थांबले होते.
+[S2] आपली प्रकृती ठीक नसल्यामुळं लघुशंकेसाठी थांबावं लागलं असं त्यांनी पीटीआयला सांगितलं.
+[S3] ""जलयुक्त शिवाराच्या कामासाठी मी गेल्या महिन्याभरापासून राज्याच्या दौऱ्यावर आहे.
+[S4] त्यामुळे माझी प्रकृती ठीक नव्हती,"" असं ते वृत्तसंस्थेला म्हणाले.
+[S5] ""सततच्या प्रवासामुळं मला तापही आला होता.
+[S6] त्यामुळं मला नाइलाजानं रस्त्याच्या कडेला जावं लागलं,"" असं स्पष्टीकरण त्यांनी दिलं.
+[S7] 'पद्मावती' दीपिकाचा शिरच्छेद करणाऱ्याला हा भाजप नेता देणार 10 कोटी!
+[S8] सत्ताधारी भारतीय जनता पक्षाच्या एका नेत्याने अभिनेक्षी दीपिका पदुकोण आणि दिग्दर्शक संजय लीला भंसाळी यांचा शिरच्छेद करणाऱ्याला 10 कोटींचं बक्षीस जाहीर केलं आहे.
+[S9] कारण त्यांच्या येऊ घातलेल्या 'पद्मावती' सिनेमाने या नेत्याच्या ""भावना दुखावल्या आहेत"".
+[S10] 'पद्मावती' साकारणारी दीपिका पदुकोण हिंदुस्तान टाइम्सनं दिलेल्या वृत्तानुसार हरियाणातले भाजप नेते सूरज पाल अमू यांनी जाहीर केलं आहे, ""दीपिका पदुकोण आणि दिग्दर्शक संजय लीला भंसाळी यांचा शिरच्छेद करणाऱ्याला 10 कोटींचं बक्षीस देऊ."" चित्रीकरणादरम्यान आधीच हिंसेचं गालबोट लागलेल्या या सिनेमाची रिलीज तारीख निर्मात्यांनी पुढं ढकलली आहे.
+[S11] काही ठराविक माध्यमांनाच्या प्रतिनिधींना भंसाळी यांनी हा चित्रपट आधीच दाखवल्यामुळे सेंसर बोर्डाचे अध्यक्ष प्रसून जोशी यांनी भंसाळी यांच्यावर टीका केली.
+[S12] गुजरात निवडणूक: काँग्रेसची पहिली यादी जाहीर गुजरात निवडणुकीसाठी काँग्रेसनं आपली पहिली यादी जाहीर केली आहे.
+[S13] काँग्रेसनं 77 उमेदवारांची नावं जाहीर केली आहेत, असं वृत्त NDTVनं दिलं आहे.
+[S14] काँग्रेसनं जाहीर केलेल्या या यादीमध्ये 19 पाटीदार समाजाच्या उमेदवारांचा समावेश आहे.
+[S15] त्यापैकी दोन जण हे हार्दिक पटेल यांचे निकटवर्तीय आहेत.
+[S16] ""ही निवड आम्हाला न विचारताच करण्यात आली,"" असं म्हणत पाटीदार अनामत आंदोलन समितीच्या कार्यकर्त्यांना गदारोळ केला.
+[S17] त्यांची निवड करण्यापूर्वी समितीच्या लोकांसोबत चर्चा आवश्यक होती.
+[S18] हार्दिक पटेल यांच्या अनुपस्थितीत ही निवड झाल्यामुळं हा गदारोळ झाल्याचं म्हटलं जात आहे.
+[S19] दरम्यान, हार्दिक पटेल हे काँग्रेससोबत असल्याचा दावा काँग्रेस नेत्यांनी केला आहे.
+[S20] पाटीदार समाजाला इतर मागासवर्गीय या प्रवर्गात आरक्षण मिळण्याच्या अटीवर हार्दिक पटेल हे काँग्रेससोबत जाणार आहे, असं वृत्त देण्यात आलं आहे.
+[S21] लिंग परिवर्तन केल्यास गमवावी लागेल नोकरी बीड जिल्ह्यातल्या महाराष्ट्र पोलीसच्या एका महिला काँस्टेबलने लिंग परिवर्तन करण्यासाठी पोलीस मुख्यालयाकडे परवानगी मागितली होती.
+[S22] तिचा अर्ज फेटाळून लावण्यात आल्याचं वृत्त टाइम्स ऑफ इंडियानं दिलं आहे.
+[S23] ""लिंग परिवर्तन केलं तर पुरुष काँस्टेबल म्हणून काम करता येणार नाही,"" असं अतिरिक्त पोलीस महासंचालक राजेंदर सिंह यांनी म्हटलं आहे.
+[S24] ""याआधी आमच्याकडे या प्रकारचा अर्ज आला नव्हता.
+[S25] महाराष्ट्र पोलिसांच्या इतिहासात हे प्रथमच झालं.
+[S26] अशी परवानगी देण्यासाठी कायदेशीर तरतूद नाही,"" असं पोलीस महासंचालकांनी टाइम्स ऑफ इंडियाला सांगितलं.
+[S27] आधारधारकांची माहिती 200हून अधिक सरकारी साइट्सवर उघड 200 हून अधिक सरकारी वेबसाइट्सनी आधारधारकांची वैयक्तिक माहिती आपल्या वेबसाइट्सवर दिल्याचं युनिक आयडेंटिफेशन ऑथोरिटी ऑफ इंडियानं (UIDAI किंवा आधार) म्हटलं असल्याचं वृत्त 'बिजनेस टुडे'नी दिलं आहे.
+[S28] आधार कार्ड आधारधारकांचा नाव आणि पत्ता, फोन नंबर आणि 12 आकडी आधार नंबर, ही सगळी माहिती सरकारने काही वेबसाइट्सवरच खुली ठेवली होती.
+[S29] UIDAI ने त्यांना फटकारल्यानंतर ही माहिती वेबसाइट्सवरून काढण्यात आली.
+[S30] माहिती अधिकाराच्या अंतर्गत एका अर्जाला उत्तर देताना हे उघड झालं.
+[S31] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,duplicate_candidate_keep_F2,S8,This repeats the same core claim as F2. F2 is more specific because it names the person. A human reviewer should keep one version or merge them.,high,,
+mr_india-42047923,mr,test,F2,हरियाणातले भाजप नेते सूरज पाल अमू यांनी दीपिका पदुकोण आणि दिग्दर्शक संजय लीला भंसाळी यांचा शिरच्छेद करणाऱ्याला 10 कोटींचं बक्षीस देऊ असं जाहीर केलं आहे.,S10,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S10,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42047923,mr,test,F3,काँग्रेसनं गुजरात निवडणुकीसाठी आपल्या पहिल्या यादीमध्ये 77 उमेदवारांची नावं जाहीर केली आहेत.,"S12,S13",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S12,S13",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42047923,mr,test,F4,काँग्रेसनं जाहीर केलेल्या या यादीमध्ये 19 पाटीदार समाजाच्या उमेदवारांचा समावेश असून त्यापैकी दोन जण हे हार्दिक पटेल यांचे निकटवर्तीय आहेत.,"S14,S15",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S14,S15",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42047923,mr,test,F5,बीड जिल्ह्यातल्या महाराष्ट्र पोलीसच्या एका महिला काँस्टेबलने लिंग परिवर्तन करण्यासाठी परवानगी मागितली असता तिचा अर्ज फेटाळून लावण्यात आला आहे.,"S21,S22",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S21,S22",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42047923,mr,test,F6,200 हून अधिक सरकारी वेबसाइट्सनी आधारधारकांची वैयक्तिक माहिती आपल्या वेबसाइट्सवर दिल्याचं युनिक आयडेंटिफेशन ऑथोरिटी ऑफ इंडियानं म्हटलं आहे.,S27,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S27,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42047923,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,The source is a multi-item roundup; the opening item is absent from the current fact set. This addition covers it without inferring the person’s identity.,medium,"राज्यातील दौऱ्यादरम्यान प्रकृती ठीक नसल्यामुळे आणि सततच्या प्रवासानंतर ताप आल्यामुळे एका व्यक्तीला सोलापूर-बार्शी मार्गावर थांबावं लागलं, असं त्यांनी सांगितलं.","S1,S2,S3,S4,S5,S6"
+mr_india-42047923,mr,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_international-46010334,mr,test,F1,राष्ट्राध्यक्ष मैत्रीपाला सिरिसेना यांनी पंतप्रधान रनील विक्रमसिंगे यांना पदावरून हटवून महिंदा राजपक्षे यांची पंतप्रधान म्हणून नेमणूक केली.,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] राष्ट्राध्यक्ष मैत्रीपाल सिरिसेना यांनी देशाला उद्देशून केलेल्या भाषणानंतर हा प्रकार घडला आहे.
+[S2] बरखास्त केलेल्या मंत्रिमंडळातले तेलमंत्री अर्जुना रणतुंगा कार्यालयाकडे जात असताना त्यांची गाडी जमावानं अडवण्याचा प्रयत्न केला.
+[S3] त्यावेळी त्यांच्या बॉडीगार्डनं केलेल्या गोळीबारात एकाचा मृत्यू झाला आहे.
+[S4] याआधी, राष्ट्राध्यक्ष मैत्रीपाला सिरिसेना यांनी पंतप्रधान रनील विक्रमसिंगे यांना पदावरून हटवलं आणि माजी राष्ट्राध्यक्ष महिंदा राजपक्षे यांची पंतप्रधान म्हणून नेमणूक केली.
+[S5] संविधानानुसार हा बदल केल्याचा सिरिसेना यांचा दावा आहे.
+[S6] एका भाषणात त्यांनी विक्रमसिंगे यांच्यावर जोरदार टीका करत ते भ्रष्टाचारी असल्याचा आरोप केला होता.
+[S7] रनील विक्रमसिंगे यांनी मात्र अजूनही तेच पंतप्रधान असल्याचा दावा केला आहे.
+[S8] त्यांनी सरकारी घर सोडून जाण्यास नकार दिला आहे.
+[S9] त्यांना संसदेत बहुमत सिद्ध करण्याची संधी द्यावी असं ते म्हणत आहेत.
+[S10] गोळीबर कसा झाला?
+[S11] अर्जुन रणतुंगा हे सिलोन पेट्रोलियम कार्पोरेशनच्या कार्यालयात जात असताना हा गोळीबार झाला.
+[S12] गोळी लागलेल्या 34 वर्षीय व्यक्तीचा हॉस्पिटलमध्येच मृत्यू झाला, असं डॉक्टरांनी सांगितलं.
+[S13] तर इतर दोघं जखमी झाले आहेत.
+[S14] प्रत्यक्षदर्शीनं AFP या वृत्त संस्थेला दिलेल्या माहितीनुसार, या घटनेनंतर श्रीलंकन क्रिकेट संघाचे माजी कर्णधार आणि तेलमंत्री अर्जुन रणतुंगा यांना पोलीसांनी सुरक्षा कवच घालून सुरक्षित ठिकाणी घेऊन गेले.
+[S15] रणतुंगा यांच्या बॉडीगार्डला पोलिसांनी ताब्यात घेतलं आहे.
+[S16] पुढील तपास सुरू आहे, अशी माहिती पोलिसांनी माहिती दिली.
+[S17] राष्ट्राध्यक्ष मैत्रीपाला सिरिसेना भाषणात काय म्हणाले?
+[S18] गेल्या तीन वर्षांपासून रनील विक्रमसिंगे यांच्याशी सरकारी धोरणांवरून मतभेद होते, असं राष्ट्रीय टीव्हीवर भाषण देताना मैत्रीपाला सिरिसेना म्हणाले.
+[S19] श्रीलंकन सेंट्रल बँकेच्या वादग्रस्त बाँड विक्रीमध्ये विक्रमसिंगे यांचा हात होता.
+[S20] त्यामुळे देशाला 11 अब्ज श्रीलंकन रुपयांचं नुकसान झालं, असं ते पुढे म्हणाले.
+[S21] तसंच एका कॅबिनेट मंत्र्याने राष्ट्राध्यक्षांना मारण्याचा प्लॅन केला आणि पोलिसांना त्याचा तपास करण्यापासून रोखण्याचा प्रयत्न केल्याचा आरोपही त्यांनी भाषणात केला आहे.
+[S22] महिंदा राजपक्षे यांच्याशी केलेली आघाडी म्हणजे द्वेषाचं राजकारण नाकारून नव्या लोकशाही पर्वाची सुरुवात केली आहे, असं त्यांनी सांगितलं.
+[S23] हेही वाचलंत का?
+[S24] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-46010334,mr,test,F2,बरखास्त केलेल्या मंत्रिमंडळातले तेलमंत्री अर्जुना रणतुंगा कार्यालयाकडे जात असताना त्यांच्या गाडीला अडवण्याचा प्रयत्न करणाऱ्या जमावावर त्यांच्या बॉडीगार्डने गोळीबार केला.,"S2,S3,S11",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S2,S3,S11",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-46010334,mr,test,F3,गोळीबारात गोळी लागलेल्या ३४ वर्षीय व्यक्तीचा हॉस्पिटलमध्ये मृत्यू झाला आणि इतर दोघ जण जखमी झाले.,"S12,S13",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S12,S13",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-46010334,mr,test,F4,गोळीबार करणाऱ्या अर्जुन रणतुंगा यांच्या बॉडीगार्डला पोलिसांनी ताब्यात घेतले आहे.,S15,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S15,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-46010334,mr,test,F5,रनील विक्रमसिंगे यांनी आपणच अजूनही पंतप्रधान असल्याचा दावा केला असून सरकारी घर सोडून जाण्यास नकार दिला आहे.,"S7,S8",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S7,S8",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_international-46010334,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,Adds the stated political background to the leadership dispute.,medium,"राष्ट्राध्यक्ष सिरिसेना यांनी सांगितले की, गेल्या तीन वर्षांपासून सरकारी धोरणांवरून त्यांचे पंतप्रधान विक्रमसिंगे यांच्याशी मतभेद होते.",S18
+mr_international-46010334,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-42549757,mr,test,F1,महाराष्ट्रात सोमवारी दुपारनंतर भीमा कोरेगावच्या घटनेवर आधारीत चर्चा सोशल मीडियामध्ये सुरू झाली.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] महाराष्ट्रात सोमवारी दुपारनंतर भीमा कोरेगावच्या घटनेवर आधारीत चर्चा सोशल मीडियामध्ये सुरू झाली.
+[S2] मंगळवारी याच अनुषंगानं फेसबूकवर मुख्यमंत्र्यांचा निषेध करणारा हॅशटॅग ट्रेंडमध्ये होता.
+[S3] मुंबईतील काही भागात, मंगळवारी रास्ता रोका करण्याचा प्रयत्न झाल्यानंतर सोशल मीडियात ही घटना आणि त्याअनुषंगानं आरोप-प्रत्यारोपांची चर्चा झडू लागली.
+[S4] एक-एक करत विविध हॅशटॅग ट्रेंडमध्ये येऊ लागले.
+[S5] ट्विटरवर साधारणतः दुपारी बारा ते एक वाजल्यानंतर #Chembur #DalitProtest हे हॅशटॅग ट्रेंडमध्ये आले.
+[S6] चेंबूरमधील रास्ता रोकानंतर तीनही हॅशटॅग मोठ्याप्रमाणावर ट्रेंडमध्ये आले.
+[S7] एव्हाना महारष्ट्राबाहेरच्या लोकांनाही कोरेगाव भीमा इथली घटना कळलेली होती.
+[S8] #Chembur #DalitProtest या हॅशटॅगनं पोलीस त्याचप्रमाणे माध्यमकर्मी, सामाजिक चळवळीतल्या व्यक्ती, सेलिब्रिटी यांनी शांततेचं आवाहन करणारे ट्वीट केले.
+[S9] ट्वीरवर बुधवारी सकाळी सहा हॅशटॅग हे भीमा कोरेगावच्या घटनेशी संबधित होते.
+[S10] #BhimaKoregaonViolence #Dalit #MaharashtraCasteClash हे तीन हॅशटॅग मंगळवारी दुपारपासून ट्रेंडीग होत आहेत.
+[S11] ट्विटरच्या टॉप तीन हॅशटॅगमध्ये भीमा कोरेगावच्या घटनेशी संबधित हे तीन हॅशटॅग होते.
+[S12] या हॅशटॅगअंतर्गत राजकीय वक्तव्य, आरोप-प्रत्यारोप केले जात होते.
+[S13] मंगळवारी दिवसभर हे हॅशटॅग चालले.
+[S14] त्यानंतर बुधवारी सकाळीसुद्धा हेच हॅशटॅग ट्रेंडींगमध्ये होते.
+[S15] टॉप टेन हॅशटॅगमध्ये भीमा कोरेगावच्या घटनेशी संबधित सहा हॅशटॅग ट्रेंडमध्ये होते.
+[S16] यामध्ये #BhimaKoregaonViolence #Dalit Maharashtra, #Dalit, #KoregaonBhima, #Chembur आणि #Section 144 या हॅशटॅगचा समावेश होता.
+[S17] बुधवारी सकाळी महाराष्ट्रात यासोबतच #MaharashtraBandh हा हॅशटॅगही ट्रेंडमध्ये होता.
+[S18] मंगळवारी महाराष्ट्रात पडसाद उमटले गुगलवरही Mumbai‬, ‪Maharashtra Police‬, ‪Bandh‬, ‪Dalit‬‬, Maharashtra, Bhima River हे शब्द ट्रेंड होत होते.
+[S19] यामध्ये विशेषतः इंटरनेटवर भीमा कोरेगावशी संबधित शोधण्यात येणारी माहिती आणि बातम्यांचा समावेश होता.
+[S20] फेसबुकवर #ShameOnCM या हॅशटॅगसोबतच #BhimaKoregaon #भीमा_कोरेगाव हे हॅशटॅग ट्रेंडमध्ये होते.
+[S21] भीमा कोरेगाव इथल्या घटनेचे व्हीडिओ शेअर केले जात होते.
+[S22] नंतर-नंतर महाराष्ट्रात विविध ठिकाणी होणाऱ्या आंदोलनांची छायाचित्रं आणि माहिती शेअर केल्या जाऊ लागली.
+[S23] तुम्ही हे पाहिलं का?
+[S24] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42549757,mr,test,F2,मंगळवारी फेसबूकवर मुख्यमंत्र्यांचा निषेध करणारा हॅशटॅग ट्रेंडमध्ये होता.,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42549757,mr,test,F3,ट्विटरवर साधारणतः दुपारी बारा ते एक वाजल्यानंतर #Chembur आणि #DalitProtest हे हॅशटॅग ट्रेंडमध्ये आले.,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S5,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42549757,mr,test,F4,बुधवारी सकाळी महाराष्ट्रात #MaharashtraBandh हा हॅशटॅग ट्रेंडमध्ये होता.,S17,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S17,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-42549757,mr,test,F5,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,Summarises the scale of the event-related hashtag trend.,medium,टॉप टेन ट्रेंडिंग हॅशटॅगमध्ये भीमा कोरेगावच्या घटनेशी संबंधित सहा हॅशटॅगचा समावेश होता.,S15
+mr_india-42549757,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-44545440,mr,test,F1,मंगळवारी रात्री मुंबईत एका प्रतिष्ठित सोहळ्यात मानुषी छिल्लरने अनुकृती वास ला 'मिस इंडिया'चा मुकुट घातला.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] अनुकृती वास मंगळवारी रात्री मुंबईत एका प्रतिष्ठित सोहळ्यात 'मिस वर्ल्ड 2017' मानुषी छिल्लरने अनुकृतीला 'मिस इंडिया'चा मुकुट घातला.
+[S2] मानुषी हिच्याशिवाय अभिनेत्री मलायका अरोरा, अभिनेता बॉबी देओल, कुणाल कपूर, फॅशन डिझायनर गौरव गुप्ता, क्रिकेटपटू के.
+[S3] एल.
+[S4] राहुल आणि इरफान पठाण तसंच पत्रकार फाये डिसूझा यांनी या स्पर्धेचं परीक्षण केलं.
+[S5] तर अभिनेत्री माधुरी दीक्षित, करीना कपूर, जॅकलिन फर्नांडिस यांच्या धमाकेदार डान्स परफॉ़र्मन्सनी या सोहळ्याची रंगत वाढवली.
+[S6] दिग्दर्शक करण जोहर आणि अभिनेता आयुषमान खुराना यांनी कार्यक्रमाचं सूत्रसंचालन केलं.
+[S7] कोण आहे अनुकृती?
+[S8] 19 वर्षांची अनुकृती वास मूळ तामिळनाडूची असून ती एक खेळाडू आणि नृत्यांगनाही आहे.
+[S9] बॉलिवुड नाईटमध्ये तिने माधुरी दीक्षितच्या गाण्यावर डान्स केला होता.
+[S10] आपल्या आईचं स्वप्न पूर्ण करण्यासाठी अनुकृती फ्रेंच भाषेत B.A.
+[S11] करत आहे.
+[S12] चेन्नईच्या लोयोला कॉलेजमध्ये ती दुसऱ्या वर्षाला आहे.
+[S13] पुढे तिला सुपर मॉडल व्हायचं आहे.
+[S14] आपल्या एका व्हीडिओमध्ये ती सांगते, ""मी तामिळनाडूच्या त्रिचीमध्ये लहानाची मोठी झाली जिथे अजूनही मुलींचं आयुष्य बंदिस्त आहे.
+[S15] इथे संध्याकाळी 6 नंतर घराबाहेर पडू शकत नाही.
+[S16] मी अशा वातावरणाच्या पूर्ण विरोधात आहे.
+[S17] मला ही साचेबद्ध विचारसरणी मोडून काढायची आहे.
+[S18] म्हणूनच मी मिस इंडियाच्या स्पर्धेत भाग घेण्याचा निर्णय घेतला."" ""आता मी इथपर्यंत पोहोचल्यानंतर हे सांगू इच्छिते, की तुम्ही सुद्धा आता या रूढी परंपरांच्या कैदेतून बाहेर पडा आणि तुम्हाला जिथे पोहोचायचं आहे, त्या दिशेने वाटचाल करायला सुरुवात करा,"" ती म्हणाली.
+[S19] 'मिस वर्ल्ड २०१७' मानुषी छिल्लर अनुकृतीला 'मिस इंडिया' चा मुकुट घालताना अनुकृती सांगते की तिची इमेज टॉम बॉय मुलीसारखी आहे, जिला बाईक चालवण्याची क्रेझ आहे.
+[S20] नुकतंच 'पॉप डायरीज' नावाच्या एका YouTube चॅनलला दिलेल्या मुलाखतीत अनुकृतीने या बाईकप्रेमाचा उल्लेख केला आहे.
+[S21] सोनम कपूर, कायली करदाशियान आणि रणवीर सिंग तिला खूप आवडतात, असंही तिने यावेळी सांगितलं होतं.
+[S22] अनुकृती सांगते, ""मला आजवर कधीच जग फिरण्याची किंवा बघण्याची संधी मिळाली नाही.
+[S23] पण आता जर संधी मिळाली तर तुम्हाला मी घरी दिसणारच नाही.
+[S24] कारण मला फिरायला आणि अॅडव्हेंचर करायला आवडतं."" ""मी एक अॅथलीट आहे, आणि माझे मित्र मला सांगतात की पॅराग्लाइडिंग हा सगळ्यांत थरारक अनुभव आहे.
+[S25] मला जर संधी मिळाली तर मी नक्कीच हिमाचल प्रदेशात जाऊन पॅराग्लाइडिंग करेन.
+[S26] मी असं ऐकलं आहे की पॅरा ग्लाइडिंग करण्यासाठी ते जागातलं सर्वांत सुंदर ठिकाण आहे,"" ती सांगते.
+[S27] हेही वाचलंत का?
+[S28] नक्की पाहा : वर्णभेद असल्याचं सांगतेय गडद रंगावरून टोमणे सहन करणारी आफ्रिकन मॉडल (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-44545440,mr,test,F2,१९ वर्षांची अनुकृती वास मूळ तामिळनाडूची असून ती खेळाडू आणि नृत्यांगना आहे.,S8,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S8,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-44545440,mr,test,F3,अनुकृती चेन्नईच्या लोयोला कॉलेजमध्ये फ्रेंच भाषेत B.A. करत असून ती दुसऱ्या वर्षाला आहे.,"S10,S12",False,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate_with_evidence_id_fix,"S10,S11,S12","The French BA detail is split across adjacent numbered source fragments; include the missing middle fragment. The claim appears supported, but the human reviewer must confirm.",medium,,
+mr_india-44545440,mr,test,F4,"मलायका अरोरा, बॉबी देओल, कुणाल कपूर, गौरव गुप्ता, के. एल. राहुल, इरफान पठाण आणि फाये डिसूझा यांनी या स्पर्धेचं परीक्षण केलं.","S2,S3,S4",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S2,S3,S4",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-44545440,mr,test,F5,दिग्दर्शक करण जोहर आणि अभिनेता आयुषमान खुराना यांनी कार्यक्रमाचं सूत्रसंचालन केलं.,S6,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S6,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-44545440,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-44545440,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-54054124,mr,test,F1,व्होडाफोन मधील 'व्ही' आणि आयडिया मधील 'आय' ही अक्षरे एकत्र करून 'व्ही' (Vi) या नवीन ब्रँडचे नाव ठेवण्यात आले आहे.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] व्होडाफोन मधसा 'व्ही' आणि आयडियामधला 'आय' ही अक्षरं एकत्र करून या बँडचं नाव ठेवण्यात आलं आहे.
+[S2] Twitter पोस्ट समाप्त, 1 व्होडाफोन-आयडिया एकत्र आल्यानंतरही दोन्ही ब्रँड स्वतंत्रपणे काम करत होते.
+[S3] मात्र आता संयुक्तपणे नवा ब्रँड जाहीर करण्यात आला आहे.
+[S4] या नव्या बँडची https://www.myvi.in/ ही बेवसाईटसुद्धा लॉन्च करण्यात आली आहे.
+[S5] दरम्यान ज्यांच्याकडे व्होडाफोन किंवा आयडियाचे सीम आहेत, त्यांना काहीच बदल करावा लागणार नसल्याचं कंपनीकडून स्पष्ट करण्यात आलं आहे.
+[S6] तसंच लोकांचे नंबर आणि प्लॅन आधी प्रमाणेच काम करणार असल्याचंही सांगण्यात आलं आहे.
+[S7] ऑगस्ट 2018 मध्ये या दोन्ही कंपन्यांचं एकत्रीकरण झालं.
+[S8] व्होडाफोनचे बहुतांश ग्राहक शहरी भागात आहेत तर आयडियाचा संचार प्रामुख्याने ग्रामीण भागात आहे.
+[S9] ग्राहकांना कॉल केल्यानंतर अखंडित बोलता यावं, कॉल ड्रॉपसारख्या समस्या उद्भवू नयेत तसंच ग्राहकांसाठी नव्या योजना जाहीर केलं जाण्याची शक्यता आहे.
+[S10] गेल्या काही दिवसात व्होडाफोनच्या नेटवर्कसंदर्भात ग्राहकांच्या तक्रारी वाढल्या आहेत.
+[S11] जिओ आणि एअरटेल या कंपन्यांना टक्कर देण्यासाठी व्होडाफोन-आयडियाला नव्या रुपात, नव्या ढंगात सादर व्हावं लागणार आहे.
+[S12] व्होडाफोन ही ब्रिटिश कंपनी आहे तर आयडिया ही आदित्य बिर्लांची कंपनी आहे.
+[S13] अॅमेझॉन आणि व्हेरीझॉन या कंपन्यांकडून झालेल्या गुंतवणुकीसंदर्भात माहिती देण्यात येईल.
+[S14] शेअर्सची विक्री आणि गुंतवणुकीच्या माध्यमातून 25000 कोटी रुपयांपर्यंत रक्कम उभी करणार असल्याचं व्होडाफोन-आयडियाने स्टॉक एक्सचेंजला कळवलं आहे.
+[S15] गेल्या वर्षी सर्वोच्च न्यायालयाच्या निर्णयाने कंपनीला दणका बसला होता.
+[S16] 58,254 कोटी रुपये जमा करण्याचा आदेश न्यायालयाने दिला होता.
+[S17] ही रक्कम जमा करण्यासाठी न्यायालयाने कंपनीला दहा वर्षांचा कालावधी दिला आहे.
+[S18] हेही वाचलंत का?
+[S19] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54054124,mr,test,F2,नव्या ब्रँडची https://www.myvi.in/ ही वेबसाईट लॉन्च करण्यात आली आहे.,S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54054124,mr,test,F3,व्होडाफोन आणि आयडिया या दोन्ही कंपन्यांचे एकत्रीकरण ऑगस्ट 2018 मध्ये झाले.,S7,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S7,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54054124,mr,test,F4,व्होडाफोन ही ब्रिटिश कंपनी आहे तर आयडिया ही आदित्य बिर्लांची कंपनी आहे.,S12,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S12,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54054124,mr,test,F5,"सर्वोच्च न्यायालयाच्या निर्णयानुसार कंपनीला 58,254 कोटी रुपये जमा करण्याचा आदेश देण्यात आला असून, ही रक्कम जमा करण्यासाठी दहा वर्षांचा कालावधी देण्यात आला आहे.","S16,S17",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S16,S17",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-54054124,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,Adds a material financial detail not covered by the current facts.,medium,"व्होडाफोन-आयडियाने शेअर्सची विक्री आणि गुंतवणुकीद्वारे 25,000 कोटी रुपयांपर्यंत निधी उभारण्याची योजना स्टॉक एक्सचेंजला कळवली होती.",S14
+mr_india-54054124,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-57039517,mr,test,F1,जस्टिस डी. वाय. चंद्रचूड यांच्या नेतृत्त्वाखालच्या सुप्रीम कोर्टाच्या पीठाने हा आदेश दिलाय.,"S1,S2,S3",True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] जस्टिस डी.
+[S2] वाय.
+[S3] चंद्रचूड यांच्या नेतृत्त्वाखालच्या सुप्रीम कोर्टाच्या पीठाने हा आदेश दिलाय.
+[S4] हा टास्क फोर्स देशभरातल्या विविध राज्यांमधली ऑक्सिजन उपलब्धता, पुरवठा आणि वितरणाची पाहणी करून कुठे किती ऑक्सिजनची वा वितरणाची गरज आहे, याविषयीच्या सूचना देईल.
+[S5] यासोबतच कोव्हिड -19 वरच्या उपचारांमध्ये लागणाऱ्या औषधांच्या योग्य उपलब्धतेसाठीच्या सूचनाही हा टास्क फोर्स देईल.
+[S6] 12 सदस्यांच्या या राष्ट्रीय टास्क फोर्समध्ये वैद्यकीय क्षेत्रातले तज्ज्ञ आणि डॉक्टर्स यांचा समावेश आहे.
+[S7] याशिवाय यामध्ये केंद्र सरकारचे कॅबिनेट सेक्रेटरीही असतील.
+[S8] या टास्क फोर्समध्ये मुंबईतल्या हिंदुजा आणि ब्रीच कँडी हॉस्पिटलचे कन्सलटंट चेस्ट फिजीशियन डॉ.
+[S9] झरीर उदवाडिया आणि मुंबईतल्या मुलुंडमधल्या फोर्टिस हॉस्पिटलचे क्रिटिकल केअर विभागाचे संचालक डॉ.
+[S10] राहुल पंडित यांचाही समावेश आहे.
+[S11] ""कोरोनाच्या या जागतिक साथीदरम्यान सार्वजनिक आरोग्यविषयक पावलं उचलण्यासाठी विज्ञाननिष्ठ आणि त्या क्षेत्रातलं विशेष ज्ञान पुरवण्यासाठी हा टास्क फोर्स तयार करण्यात येत असून या टास्क फोर्ससोबत देशभरातले आघाडीचे तज्ज्ञ सदस्य आणि सहकारी म्हणून जोडले जाण्याची अपेक्षा आहे,"" असं सुप्रीम कोर्टाने म्हटलंय.
+[S12] हा टास्क फोर्स केंद्र आणि कोर्टाकडे आपले रिपोर्ट्स सादर करेल.
+[S13] ऑक्सिजनच्या तुटवड्यामुळे देशभरातल्या अनेक हॉस्पिटल्समध्ये गेल्या काही दिवसांत रुग्णांचा जीव गेलाय.
+[S14] महाराष्ट्रामध्ये ऑक्सिजनचा तुटवडा भासू लागल्यानंतर दक्षिण भारतातून ऑक्सिजन एक्स्प्रेसद्वारे ऑक्सिजन आणला गेला होता.
+[S15] त्यानंतर थेट एअरलिफ्ट करून म्हणजे टँकरची विमानाद्वारे वाहतूक करून अनेक राज्यांत ऑक्सिजनचा पुरवठा करण्यात येतोय.
+[S16] हे वाचलंत का?
+[S17] (बीबीसी न्यूज मराठीचे सर्व अपडेट्स मिळवण्यासाठी आम्हाला YouTube, Facebook, Instagram आणि Twitter वर नक्की फॉलो करा.
+[S18] बीबीसी न्यूज मराठीच्या सगळ्या बातम्या तुम्ही Jio TV app वर पाहू शकता.
+[S19] 'सोपी गोष्ट' आणि '3 गोष्टी' हे मराठीतले बातम्यांचे पहिले पॉडकास्ट्स तुम्ही Gaana, Spotify, JioSaavn आणि Apple Podcasts इथे ऐकू शकता.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S1,S2,S3",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57039517,mr,test,F2,"हा टास्क फोर्स देशभरातल्या विविध राज्यांमधली ऑक्सिजन उपलब्धता, पुरवठा आणि वितरणाची पाहणी करेल.",S4,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S4,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57039517,mr,test,F3,"12 सदस्यांच्या राष्ट्रीय टास्क फोर्समध्ये वैद्यकीय क्षेत्रातील तज्ज्ञ, डॉक्टर्स आणि केंद्र सरकारचे कॅबिनेट सेक्रेटरी यांचा समावेश आहे.","S6,S7",True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,"S6,S7",The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57039517,mr,test,F4,हा टास्क फोर्स केंद्र आणि कोर्टाकडे आपले रिपोर्ट्स सादर करेल.,S12,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S12,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-57039517,mr,test,F5,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,"Adds the task force’s medicine-availability responsibility, beyond oxygen.",medium,कोविड-19 उपचारांसाठी लागणाऱ्या औषधांची योग्य उपलब्धता सुनिश्चित करण्याबाबतही टास्क फोर्स सूचना देणार होता.,S5
+mr_india-57039517,mr,test,F6,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,
+mr_india-48082096,mr,test,F1,महेंद्रसिंग धोनीच्या चेन्नई सुपर किंग्सचा प्लेऑफमधील प्रवेश पक्का झाला आहे.,S1,True,UNVALIDATED_LLM_SUGGESTION,,,,,"[S1] महेंद्रसिंग धोनीच्या चेन्नई सुपर किंग्सचा प्लेऑफ प्रवेश पक्का झाला आहे.
+[S2] चेन्नई गुणतालिकेत अव्वल स्थानी आहे.
+[S3] त्यांचा बाद फेरीतला प्रवेश बऱ्यापैकी पक्का होता.
+[S4] मात्र प्रत्येक मॅचगणिक बदलत्या समीकरणांमुळे औपचारिकदृष्ट्या चेन्नईचा संघ बाद फेरीत पोहोचला नव्हता.
+[S5] हैदराबादचा पराभव होताच चेन्नईचं बाद फेरीतलं स्थान पक्कं झालं आहे.
+[S6] आतापर्यंत खेळलेल्या सर्व हंगामांमध्ये चेन्नईने प्लेऑफ गाठण्याची परंपरा कायम राखली.
+[S7] मधली दोन वर्षं संघावर बंदी आली होती, तीच अपवाद.
+[S8] राजस्थान आणि हैदराबाद दोन्ही संघांचे महत्त्वपूर्ण खेळाडू वर्ल्डकपपूर्वी आयोजित वनडे मालिकेत खेळण्यासाठी इंग्लंडचे खेळाडू मायदेशी परतले.
+[S9] यामुळे दोन्ही संघांचं आव्हान कमकुवत झालं आहे.
+[S10] राजस्थानचे बेन स्टोक्स, जोस बटलर आणि जोफ्रा आर्चर तर सनरायझर्सचा जॉनी बेअरस्टो मायदेशी परतले.
+[S11] हैदराबादने प्रथम फलंदाजी करताना 160 धावांची मजल मारली.
+[S12] मनीष पांडेने 36 चेंडूत 9 चौकारांसह 61 धावांची खेळी केली.
+[S13] डेव्हिड वॉर्नर (37) धावांचा अपवाद वगळता मनीषला अन्य फलंदाजांची साथ मिळू शकली नाही.
+[S14] राजस्थानतर्फे श्रेयस गोपाळ, वरुण आरोन, जयदेव उनाडकत आणि ओशाने थॉमस यांनी प्रत्येकी 2 विकेट्स घेतल्या.
+[S15] राजस्थानचा कर्णधार स्टीव्हन स्मिथ आणि बेन स्टोक्स बटलर मायदेशी परतल्याने संधी मिळालेल्या इंग्लंडच्याच लिआम लिव्हिंगस्टोन आणि अजिंक्य रहाणे जोडीने 78 धावांची खणखणीत सलामी दिली.
+[S16] लिव्हिंगस्टोनने 39 तर रहाणेने 44 धावांची खेळी केली.
+[S17] संजू सॅमसनने नाबाद 48 धावांची खेळी करत राजस्थानच्या विजयावर शिक्कामोर्तब केलं.
+[S18] जयदेव उनाडकतला मॅन ऑफ द मॅच पुरस्काराने गौरवण्यात आलं.
+[S19] हे वाचलंत का?
+[S20] (बीबीसी मराठीचे सर्व अपडेट्स मिळवण्यासाठी तुम्ही आम्हाला फेसबुक, इन्स्टाग्राम, यूट्यूब, ट्विटर वर फॉलो करू शकता.'बीबीसी विश्व' रोज संध्याकाळी 7 वाजता JioTV अॅप आणि यूट्यूबवर नक्की पाहा.)",AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S1,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48082096,mr,test,F2,चेन्नई गुणतालिकेत अव्वल स्थानी आहे.,S2,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S2,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48082096,mr,test,F3,हैदराबादचा पराभव होताच चेन्नईचे बाद फेरीतले स्थान पक्के झाले आहे.,S5,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,overlap_candidate_merge_with_F1,S5,"This overlaps with F1 on Chennai qualifying for the playoffs. F3 adds the trigger (Hyderabad’s loss), so merge the two into one fact rather than counting them as two distinct facts.",high,,
+mr_india-48082096,mr,test,F4,हैदराबादने प्रथम फलंदाजी करताना 160 धावांची मजल मारली.,S11,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S11,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48082096,mr,test,F5,मनीष पांडेने 36 चेंडूत 9 चौकारांसह 61 धावांची खेळी केली.,S12,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S12,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48082096,mr,test,F6,जयदेव उनाडकतला मॅन ऑफ द मॅच पुरस्काराने गौरवण्यात आले.,S18,True,UNVALIDATED_LLM_SUGGESTION,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,approve_candidate,S18,The project’s exact-quote evidence check passed for the cited source sentence(s). The paraphrase appears suitable as a candidate; a fluent reviewer must still confirm that the full claim is entailed and salient.,medium-high,,
+mr_india-48082096,mr,test,F7,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,ai_addition_candidate_human_review,,Adds the match-winning contribution. Consider merging F1 and F3 because both state Chennai’s playoff qualification.,medium,संजू सॅमसनने नाबाद 48 धावांची खेळी करत राजस्थानच्या विजयावर शिक्कामोर्तब केलं.,S17
+mr_india-48082096,mr,test,F8,,,,blank_for_additions,,,,,,AI_FIRST_PASS_ONLY_HUMAN_CONFIRMATION_REQUIRED,blank_slot_no_addition_yet,,Blank template slot. An AI addition is suggested only where the source contains a salient fact not already represented; otherwise leave this slot empty.,n/a,,

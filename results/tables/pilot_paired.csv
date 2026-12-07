@@ -1,0 +1,11 @@
+pair_id,language,method,code_mixed,monolingual,delta_codemix_minus_mono
+hi_060120_speaker_cashcamera,hi,m0,1.0,1.0,0.0
+hi_060120_speaker_cashcamera,hi,m1,1.0,1.0,0.0
+hi_060120_speaker_cashcamera,hi,m2,1.0,1.0,0.0
+hi_060129_nepal_candidate_rj,hi,m0,1.0,1.0,0.0
+hi_060129_nepal_candidate_rj,hi,m1,1.0,1.0,0.0
+hi_060129_nepal_candidate_rj,hi,m2,1.0,1.0,0.0
+mr_india-45357021,mr,m0,1.0,1.0,0.0
+mr_india-45357021,mr,m1,1.0,1.0,0.0
+mr_international-46175760,mr,m0,0.6666666666666666,1.0,-0.33333333333333337
+mr_international-46175760,mr,m2,1.0,1.0,0.0

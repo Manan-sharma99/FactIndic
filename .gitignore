@@ -1,0 +1,27 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local caches and transient files
+results/cache/
+results/tmp/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# Keep the project's sampled data and reported results under version control.
+# Do not add full upstream XL-Sum downloads or unrelated raw corpora.

@@ -1,0 +1,10 @@
+# Human review
+Use actual fluent human reviewers. Never fill a reviewer ID for automated suggestions.
+
+1. `codemix_validation_template.csv`: compare full source and variant, checking all facts, negation, attribution, relationships, naturalness. Approve, reject, correct (supply complete corrected text), or uncertain. Record reviewer ID. Do not approve merely because numbers match.
+2. `key_facts_review.csv`: read original article; approve, reject, edit or add salient atomic facts. Edit evidence IDs as needed. Keep 4–6 distinct facts where reasonable; record reviewer ID. Do not use generated summaries when choosing facts.
+3. `*_blind.csv`: independently decompose summary into atomic claims; fill claims_json as a JSON array of objects with claim, verdict (SUPPORTED/CONTRADICTED/UNSUPPORTED), error_category (see config; null if supported). Fill retained_fact_ids_json with an array of correctly retained approved IDs, meaning_score 0 major distortion/1 minor distortion/2 no distortion, annotator_id. Do not inspect private mapping. Compare human and automated scores and disclose limitations. Human annotation is separate from automated scores.
+
+**Completion requirement:** On the key-fact review sheet, decide every nonempty suggestion (approve/reject/edit). Add missing salient facts in blank rows. Every retained fact must have a real reviewer ID and at least one correct original sentence ID; a valid ID alone does not establish entailment. Mark `review_complete(yes)` as `yes` on one row only after reviewing the entire article and all suggestions. Uncompleted articles are excluded from recall. For manual fact templates the same completion field is required. Do not change the original source text or numbered source columns. If correcting code-mixed text, enter the entire corrected version in `corrected_text` and leave the source and original generated variant columns unchanged.
+
+Use one adjudicated set of human labels per blinded summary; if multiple reviewers participate, reconcile disagreements separately before import. The comparison is score-level (human vs automated), not claim-level agreement.
