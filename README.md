@@ -65,20 +65,32 @@ FactIndic follows a multi-stage architecture combining Indic-language text proce
 
 ```mermaid
 flowchart TD
-    A["Indic / Code-Mixed Input"] --> B["Text Preprocessing"]
+    A["Indic / Code-Mixed Input"] --> B["Input Preprocessing"]
     B --> C["Language Identification"]
-    C --> D["IndicBERT Contextual Representation"]
-    D --> E["Named Entity Recognition"]
-    D --> F["Sentence-Level Analysis"]
-    E --> G["Atomic Fact Extraction"]
-    F --> G
-    G --> H["Evidence Mapping"]
-    H --> I["Prompt-Based Summary Generation"]
-    I --> J["Claim-Level Factuality Verification"]
-    J --> K["Semantic Similarity and Entailment"]
-    K --> L["Correction and Refinement"]
-    L --> M["Final Summary"]
-    M --> N["Evaluation and Performance Metrics"]
+    C --> D["IndicBERT Encoder"]
+    D --> E["Contextual Embeddings"]
+    E --> F["Named Entity Recognition"]
+    E --> G["Sentence-Level Semantic Analysis"]
+    F --> H["Entity and Relationship Extraction"]
+    G --> I["Atomic Fact Extraction"]
+    H --> I
+    I --> J["Evidence Mapping and Alignment"]
+    J --> K["Fact-Aware Prompt Construction"]
+    K --> L["LLM-Based Summary Generation"]
+    L --> M["Claim-Level Factuality Verification"]
+    M --> N["Semantic Similarity Analysis"]
+    N --> O["Natural Language Inference"]
+    O --> P{"Factual Consistency Check"}
+    P -->|Supported| Q["Retain Claim"]
+    P -->|Contradicted| R["Flag and Correct"]
+    P -->|Unsupported| S["Remove or Regenerate"]
+    R --> T["Summary Refinement"]
+    S --> T
+    Q --> U["Final Summary"]
+    T --> U
+    U --> V["Evaluation Module"]
+    V --> W["Precision / Recall / F1 / ROUGE"]
+    W --> X["Performance Analysis and Visualisation"]
 ```
 
 ### 2. NLP Processing Components
